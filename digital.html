@@ -1,0 +1,2211 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#0f172a">
+  <title>Digital Dost Centre • Ultimate Pro</title>
+  <meta name="description" content="Digital Dost Centre - Sarkari Naukri, Admit Card, Result, Admission, Scholarship, Online Form, Latest Job Alert and Government Updates.">
+
+<meta name="keywords" content="Digital Dost Centre, Sarkari Result, Admit Card, Admission, Online Form, Scholarship, Job Alert, Government Jobs, Bihar Jobs, Result">
+
+<meta name="robots" content="index, follow">
+
+<meta name="author" content="Digital Dost Centre">
+
+<meta property="og:title" content="Digital Dost Centre">
+<meta property="og:description" content="Latest Sarkari Naukri, Admit Card, Result, Admission and Online Form Updates">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+
+
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="canonical" href="https://YOUR-DOMAIN.com/">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.13.0/firebase-app.js";
+    import { getDatabase, ref, get, remove, push, set, update } from "https://www.gstatic.com/firebasejs/12.13.0/firebase-database.js";
+    const firebaseConfig = {
+      apiKey: "AIzaSyDgZUvqXeXJAOep7BggNvXDddtnLtLY8RE",
+      authDomain: "digital-dost-centre.firebaseapp.com",
+      databaseURL: "https://digital-dost-centre-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "digital-dost-centre",
+      storageBucket: "digital-dost-centre.firebasestorage.app",
+      messagingSenderId: "367152047248",
+      appId: "1:367152047248:web:4f9c5d73bdae87d05ba415",
+      measurementId: "G-F1342G7WD3"
+    };
+    const app = initializeApp(firebaseConfig);
+    window.db = getDatabase(app);
+    window.firebaseRef = ref; window.firebaseGet = get; window.firebaseRemove = remove;
+    window.firebasePush = push; window.firebaseSet = set; window.firebaseUpdate = update;
+  </script>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-light: #dbeafe;
+      --primary-glow: rgba(37,99,235,0.45);
+      --success: #059669;
+      --success-light: #d1fae5;
+      --success-glow: rgba(5,150,105,0.35);
+      --warning: #d97706;
+      --warning-light: #fef3c7;
+      --danger: #dc2626;
+      --danger-light: #fee2e2;
+      --danger-glow: rgba(220,38,38,0.35);
+      --purple: #7c3aed;
+      --purple-light: #ede9fe;
+      --purple-glow: rgba(124,58,237,0.35);
+      --gray-50: #f8fafc;
+      --gray-100: #f1f5f9;
+      --gray-200: #e2e8f0;
+      --gray-300: #cbd5e1;
+      --gray-400: #94a3b8;
+      --gray-500: #64748b;
+      --gray-600: #475569;
+      --gray-700: #334155;
+      --gray-800: #1e293b;
+      --gray-900: #0f172a;
+      --radius-xs: 4px;
+      --radius-sm: 6px;
+      --radius: 10px;
+      --radius-lg: 14px;
+      --radius-xl: 18px;
+      --radius-2xl: 24px;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+      --shadow: 0 1px 3px rgba(0,0,0,0.1),0 1px 2px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 6px rgba(0,0,0,0.07),0 2px 4px rgba(0,0,0,0.06);
+      --shadow-lg: 0 10px 15px rgba(0,0,0,0.1),0 4px 6px rgba(0,0,0,0.05);
+      --shadow-xl: 0 20px 25px rgba(0,0,0,0.1),0 10px 10px rgba(0,0,0,0.04);
+      --transition: all 0.25s cubic-bezier(0.4,0,0.2,1);
+      --transition-bounce: all 0.35s cubic-bezier(0.34,1.56,0.64,1);
+      --transition-spring: all 0.5s cubic-bezier(0.68,-0.55,0.265,1.55);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Inter','Poppins',sans-serif;
+      background:linear-gradient(135deg,#0f172a 0%,#1a2744 50%,#0f172a 100%);
+      display:flex;align-items:center;justify-content:center;
+      min-height:100vh;min-height:100dvh;
+      -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+      -webkit-tap-highlight-color:transparent;
+      user-select:none;-webkit-user-select:none;
+      background-attachment:fixed;
+    }
+    body::before{
+      content:'';position:fixed;top:0;left:0;right:0;bottom:0;
+      background:radial-gradient(ellipse at 20% 50%,rgba(37,99,235,0.1) 0%,transparent 50%),
+                 radial-gradient(ellipse at 80% 20%,rgba(124,58,237,0.08) 0%,transparent 50%),
+                 radial-gradient(ellipse at 50% 80%,rgba(5,150,105,0.06) 0%,transparent 50%);
+      pointer-events:none;z-index:0;
+    }
+    input,textarea,select{user-select:text;-webkit-user-select:text}
+    .app-container{
+      width:100%;max-width:520px;height:100vh;height:100dvh;
+      background:var(--gray-50);display:flex;flex-direction:column;overflow:hidden;
+      box-shadow:var(--shadow-xl),0 0 80px rgba(37,99,235,0.12);
+      position:relative;z-index:1;
+    }
+    @media(min-width:521px){
+      .app-container{height:94vh;height:94dvh;border-radius:var(--radius-2xl);margin:0 16px}
+    }
+
+    /* Header */
+    .app-header{
+      background:linear-gradient(135deg,#0f172a 0%,#1a2744 50%,#0f172a 100%);
+      color:white;padding:14px 14px 10px;flex-shrink:0;position:relative;z-index:10;
+      border-bottom:1px solid rgba(255,255,255,0.06);
+    }
+    .header-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:2px}
+    .logo-section{display:flex;align-items:center;gap:10px}
+    .logo-icon{
+      width:40px;height:40px;background:linear-gradient(135deg,#2563eb,#3b82f6,#60a5fa);
+      border-radius:var(--radius);display:flex;align-items:center;justify-content:center;
+      font-size:20px;box-shadow:0 4px 15px rgba(37,99,235,0.5);animation:logoPulse 3s ease-in-out infinite;
+    }
+    @keyframes logoPulse{
+      0%,100%{box-shadow:0 4px 15px rgba(37,99,235,0.5)}
+      50%{box-shadow:0 4px 25px rgba(37,99,235,0.8)}
+    }
+    .logo-text h1{
+      font-family:'Poppins',sans-serif;font-size:15px;font-weight:700;line-height:1.2;letter-spacing:-0.3px;
+      background:linear-gradient(135deg,#ffffff,#cbd5e1);-webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;background-clip:text;
+    }
+    .logo-text span{font-size:8px;color:var(--gray-400);font-weight:500;letter-spacing:1.5px;text-transform:uppercase}
+    .header-badge{
+      background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);
+      padding:5px 12px;border-radius:20px;font-size:8px;font-weight:600;color:#86efac;
+      letter-spacing:0.5px;backdrop-filter:blur(10px);animation:badgeGlow 2s ease-in-out infinite;
+    }
+    @keyframes badgeGlow{
+      0%,100%{border-color:rgba(255,255,255,0.12)}
+      50%{border-color:rgba(134,239,172,0.5)}
+    }
+
+    /* Nav Tabs */
+    .nav-tabs{
+      display:flex;background:rgba(255,255,255,0.1);border-radius:var(--radius);padding:3px;gap:3px;
+      margin-top:8px;backdrop-filter:blur(10px);position:relative;z-index:5;
+    }
+    .nav-tab{
+      flex:1;padding:10px 6px;background:none;border:none;color:#e2e8f0;font-weight:600;font-size:11px;
+      cursor:pointer;border-radius:7px;display:flex;align-items:center;justify-content:center;gap:4px;
+      transition:var(--transition-bounce);white-space:nowrap;letter-spacing:0.3px;
+      position:relative;overflow:hidden;text-shadow:0 1px 2px rgba(0,0,0,0.3);
+    }
+    .nav-tab::before{
+      content:'';position:absolute;inset:0;background:white;border-radius:7px;opacity:0;
+      transition:var(--transition);transform:scale(0.8);
+    }
+    .nav-tab.active::before{opacity:1;transform:scale(1)}
+    .nav-tab .material-icons, .nav-tab span{position:relative;z-index:2}
+    .nav-tab.active{color:var(--gray-900);font-weight:700;box-shadow:var(--shadow-md);text-shadow:none}
+    .nav-tab:hover:not(.active){background:rgba(255,255,255,0.15);color:#fff}
+    .nav-tab:active{transform:scale(0.95)}
+
+    /* Content */
+    .app-content{
+      flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;
+      padding:12px;scroll-behavior:smooth;
+    }
+    .app-content::-webkit-scrollbar{width:3px}
+    .app-content::-webkit-scrollbar-track{background:transparent}
+    .app-content::-webkit-scrollbar-thumb{background:var(--gray-300);border-radius:10px}
+
+    .panel{display:none;animation:panelSlideIn 0.45s cubic-bezier(0.34,1.56,0.64,1)}
+    .panel.active{display:block}
+    @keyframes panelSlideIn{
+      from{opacity:0;transform:translateY(15px) scale(0.97)}
+      to{opacity:1;transform:translateY(0) scale(1)}
+    }
+
+    /* Cards */
+    .card{
+      background:white;border-radius:var(--radius-lg);padding:14px;margin-bottom:8px;
+      box-shadow:var(--shadow-sm);border:1px solid var(--gray-200);transition:var(--transition);position:relative;
+    }
+    .card:hover{box-shadow:var(--shadow-md)}
+    .card-header{
+      display:flex;align-items:center;gap:8px;margin-bottom:12px;font-weight:600;font-size:12px;
+      color:var(--gray-800);font-family:'Poppins',sans-serif;
+    }
+    .icon-circle{
+      width:30px;height:30px;border-radius:var(--radius-sm);display:flex;align-items:center;
+      justify-content:center;font-size:14px;flex-shrink:0;
+    }
+    .icon-blue{background:var(--primary-light);color:var(--primary)}
+    .icon-green{background:var(--success-light);color:var(--success)}
+    .icon-purple{background:var(--purple-light);color:var(--purple)}
+    .icon-orange{background:var(--warning-light);color:var(--warning)}
+    .icon-red{background:var(--danger-light);color:var(--danger)}
+
+    /* Form */
+    .form-group{margin-bottom:10px}
+    .form-label{
+      display:flex;align-items:center;gap:4px;font-weight:600;margin-bottom:4px;font-size:9px;
+      color:var(--gray-500);text-transform:uppercase;letter-spacing:0.5px;
+    }
+    .form-label .required{color:var(--danger);font-size:11px}
+    .form-input,.form-select,.form-textarea{
+      width:100%;padding:9px 11px;border:1.5px solid var(--gray-200);border-radius:var(--radius);
+      font-size:12px;font-family:'Inter',sans-serif;background:white;color:var(--gray-900);
+      transition:var(--transition);outline:none;
+    }
+    .form-input:focus,.form-select:focus,.form-textarea:focus{
+      border-color:var(--primary);box-shadow:0 0 0 3px rgba(37,99,235,0.06);
+    }
+    .form-textarea{resize:vertical;min-height:50px;line-height:1.5}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+
+    /* Category Wrapper */
+    .category-wrapper{display:flex;gap:6px;align-items:stretch;position:relative}
+    .category-wrapper .form-select{flex:1;cursor:pointer}
+    .btn-add-category{
+      width:40px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:white;
+      border:none;border-radius:var(--radius);cursor:pointer;display:flex;align-items:center;
+      justify-content:center;font-size:20px;font-weight:700;transition:var(--transition-bounce);
+      flex-shrink:0;box-shadow:0 3px 12px rgba(37,99,235,0.35);position:relative;overflow:hidden;
+    }
+    .btn-add-category:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(37,99,235,0.55)}
+    .btn-add-category:active{transform:scale(0.88)}
+
+    /* Branding Text Selector */
+    .branding-selector{display:flex;gap:6px;align-items:stretch;margin-bottom:8px}
+    .branding-selector .form-select{flex:1}
+
+    /* Sub Category */
+    .sub-category-wrapper{margin-top:8px;position:relative}
+    .sub-category-input{font-size:11px;padding:8px 10px}
+
+    /* Language Toggle */
+    .lang-toggle{
+      display:flex;gap:4px;margin-bottom:8px;background:var(--gray-100);border-radius:var(--radius);padding:3px;
+    }
+    .lang-btn{
+      flex:1;padding:7px;border:none;border-radius:var(--radius-sm);cursor:pointer;
+      font-size:10px;font-weight:600;transition:var(--transition-bounce);background:transparent;
+      color:var(--gray-600);
+    }
+    .lang-btn.active{background:var(--primary);color:white;box-shadow:var(--shadow-md)}
+
+    /* Dynamic Rows */
+    .dynamic-row{
+      display:flex;gap:6px;margin-bottom:4px;align-items:center;background:var(--gray-50);
+      padding:6px 5px;border-radius:var(--radius);border:1px solid var(--gray-200);
+      transition:var(--transition);animation:rowSlideIn 0.35s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    @keyframes rowSlideIn{
+      from{opacity:0;transform:translateX(-15px)}
+      to{opacity:1;transform:translateX(0)}
+    }
+    .dynamic-row:hover{border-color:var(--gray-300);box-shadow:var(--shadow-sm)}
+    .dynamic-row .input-sm{
+      flex:1;padding:7px 8px;border:1px solid transparent;border-radius:var(--radius-sm);
+      font-size:10px;background:white;font-family:'Inter',sans-serif;transition:var(--transition);
+    }
+    .dynamic-row .input-sm:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 2px rgba(37,99,235,0.05)}
+    .dynamic-row .input-sm-wide{flex:2}
+    .btn-smart-point{
+      width:28px;height:28px;background:linear-gradient(135deg,#7c3aed,#a78bfa);color:white;
+      border:none;border-radius:50%;cursor:pointer;font-size:14px;font-weight:700;
+      display:flex;align-items:center;justify-content:center;transition:var(--transition-bounce);
+      flex-shrink:0;box-shadow:0 2px 8px rgba(124,58,237,0.3);
+    }
+    .btn-smart-point:hover{transform:scale(1.15);box-shadow:0 4px 15px rgba(124,58,237,0.5)}
+    .btn-smart-point:active{transform:scale(0.85)}
+    .btn-remove-row{
+      width:28px;height:28px;background:var(--danger-light);color:var(--danger);border:none;
+      border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;
+      font-size:12px;font-weight:700;transition:var(--transition-bounce);flex-shrink:0;opacity:0.7;
+    }
+    .btn-remove-row:hover{opacity:1;background:var(--danger);color:white;transform:scale(1.15)}
+    .btn-remove-row:active{transform:scale(0.8)}
+
+    .row-actions{display:flex;justify-content:space-between;align-items:center;margin-top:4px;gap:6px}
+    .btn-add-row{
+      padding:7px 12px;background:white;color:var(--primary);border:1.5px dashed var(--gray-300);
+      border-radius:20px;font-size:9px;font-weight:500;cursor:pointer;display:inline-flex;
+      align-items:center;gap:4px;transition:var(--transition-bounce);
+    }
+    .btn-add-row:hover{border-color:var(--primary);background:var(--primary-light);transform:translateY(-1px)}
+    .btn-add-row:active{transform:scale(0.95)}
+    .btn-clear-rows{
+      padding:7px 12px;background:var(--danger-light);color:var(--danger);border:1.5px dashed #fecaca;
+      border-radius:20px;font-size:9px;font-weight:500;cursor:pointer;display:inline-flex;
+      align-items:center;gap:4px;transition:var(--transition-bounce);
+    }
+    .btn-clear-rows:hover{background:var(--danger);color:white;border-color:var(--danger);transform:translateY(-1px)}
+
+    /* Contact Info Section */
+    .contact-info-card{
+      background:linear-gradient(135deg,#eff6ff 0%,#f0fdf4 100%);border:1.5px solid #bfdbfe;
+      border-radius:var(--radius-lg);padding:14px;margin-top:8px;position:relative;overflow:hidden;
+    }
+    .contact-info-header{
+      font-weight:700;font-size:12px;color:var(--gray-800);margin-bottom:8px;
+      display:flex;align-items:center;gap:6px;justify-content:space-between;
+    }
+    .btn-contact-history{
+      padding:4px 10px;background:var(--primary-light);color:var(--primary);border:none;
+      border-radius:15px;font-size:9px;cursor:pointer;display:flex;align-items:center;gap:3px;
+      transition:var(--transition-bounce);font-weight:500;
+    }
+    .btn-contact-history:hover{background:var(--primary);color:white;transform:translateY(-1px)}
+    .contact-editable-row{
+      display:flex;align-items:center;gap:6px;padding:8px 10px;background:white;
+      border-radius:var(--radius);margin-bottom:5px;border:1px solid var(--gray-100);transition:var(--transition);
+      cursor:pointer;position:relative;
+    }
+    .contact-editable-row:hover{border-color:var(--primary);box-shadow:var(--shadow-sm)}
+    .contact-editable-row .history-badge{
+      position:absolute;right:8px;top:-6px;background:var(--primary);color:white;
+      font-size:8px;padding:2px 7px;border-radius:10px;font-weight:600;display:none;
+    }
+    .contact-editable-row.has-history .history-badge{display:block}
+    .contact-icon-small{
+      width:28px;height:28px;border-radius:50%;display:flex;align-items:center;
+      justify-content:center;font-size:13px;flex-shrink:0;
+    }
+    .contact-input-edit{
+      flex:1;border:none;background:transparent;font-size:11px;font-weight:500;
+      color:var(--gray-900);padding:3px 0;outline:none;border-bottom:2px dashed transparent;transition:var(--transition);
+    }
+    .contact-input-edit:focus{border-bottom-color:var(--primary)}
+    .contact-input-edit.phone-highlight{color:var(--primary);font-weight:600;letter-spacing:0.5px}
+    .contact-edit-hint{font-size:7px;color:var(--gray-400);text-align:right;margin-top:3px;font-style:italic}
+
+    /* Contact History Dropdown */
+    .contact-history-dropdown{
+      position:absolute;top:100%;left:0;right:0;background:white;border:1.5px solid var(--gray-200);
+      border-radius:var(--radius);box-shadow:var(--shadow-xl);z-index:50;max-height:200px;
+      overflow-y:auto;display:none;margin-top:4px;
+    }
+    .contact-history-dropdown.show{display:block}
+    .contact-history-item{
+      padding:10px 14px;cursor:pointer;font-size:11px;border-bottom:1px solid var(--gray-100);
+      display:flex;justify-content:space-between;align-items:center;transition:var(--transition);
+    }
+    .contact-history-item:hover{background:var(--primary-light)}
+    .contact-history-item .time{font-size:8px;color:var(--gray-400)}
+
+    /* Buttons */
+    .btn-primary{
+      width:100%;padding:13px;border:none;border-radius:var(--radius);
+      background:linear-gradient(135deg,#2563eb,#1d4ed8);color:white;font-size:13px;font-weight:600;
+      cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;
+      box-shadow:0 4px 18px rgba(37,99,235,0.4);transition:var(--transition-bounce);
+      letter-spacing:0.3px;position:relative;overflow:hidden;
+    }
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(37,99,235,0.55)}
+    .btn-primary:active{transform:scale(0.96)}
+
+    /* Preview */
+    .preview-box{
+      background:var(--gray-100);border-radius:var(--radius-lg);padding:10px;margin-top:10px;
+      border:2px dashed var(--gray-300);animation:previewExpand 0.5s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    @keyframes previewExpand{
+      from{opacity:0;max-height:0;padding-top:0;padding-bottom:0;margin-top:0}
+      to{opacity:1;max-height:600px}
+    }
+    .preview-content{
+      background:white;padding:12px;border-radius:var(--radius);white-space:pre-wrap;
+      font-size:10px;line-height:1.6;border-left:4px solid var(--success);max-height:250px;overflow-y:auto;
+    }
+    .preview-actions{display:flex;gap:6px;margin-top:8px}
+    .btn-preview-action{
+      flex:1;padding:9px;border:none;border-radius:var(--radius);font-weight:600;cursor:pointer;
+      font-size:10px;display:flex;align-items:center;justify-content:center;gap:4px;transition:var(--transition-bounce);
+    }
+    .btn-copy{background:var(--gray-200);color:var(--gray-700)}
+    .btn-copy:hover{background:var(--gray-300);transform:translateY(-1px)}
+    .btn-share{background:var(--success);color:white}
+    .btn-share:hover{background:#047857;transform:translateY(-1px)}
+
+    /* History */
+    .history-header-actions{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .history-title-section h3{font-family:'Poppins',sans-serif;font-size:14px;color:var(--gray-800)}
+    .history-title-section span{font-size:9px;color:var(--gray-400)}
+    .btn-delete-all{
+      padding:7px 12px;background:var(--danger-light);color:var(--danger);border:1px solid #fecaca;
+      border-radius:20px;font-size:9px;font-weight:600;cursor:pointer;display:flex;align-items:center;
+      gap:3px;transition:var(--transition-bounce);
+    }
+    .btn-delete-all:hover{background:var(--danger);color:white;transform:translateY(-1px);box-shadow:var(--danger-glow) 0 0 20px}
+    .btn-delete-all:active{transform:scale(0.95)}
+
+    .history-item{
+      background:white;border:1px solid var(--gray-200);padding:12px;border-radius:var(--radius-lg);
+      margin-bottom:8px;transition:var(--transition-bounce);box-shadow:var(--shadow-sm);
+      animation:historyItemPop 0.45s cubic-bezier(0.34,1.56,0.64,1);position:relative;overflow:hidden;
+    }
+    @keyframes historyItemPop{
+      from{opacity:0;transform:translateY(15px) scale(0.95)}
+      to{opacity:1;transform:translateY(0) scale(1)}
+    }
+    .history-item:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:var(--gray-300)}
+    .history-item-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px}
+    .history-tag{
+      font-size:8px;background:var(--primary-light);color:var(--primary);padding:2px 7px;
+      border-radius:12px;font-weight:600;letter-spacing:0.3px;
+    }
+    .history-tag.custom-tag{background:var(--purple-light);color:var(--purple)}
+    .history-time{font-size:8px;color:var(--gray-400)}
+    .history-title{font-size:12px;font-weight:600;color:var(--gray-900);margin-bottom:3px;line-height:1.3}
+    .history-preview-text{
+      font-size:9px;color:var(--gray-500);line-height:1.4;margin-bottom:8px;
+      display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    }
+    .history-actions{
+      display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;
+      -webkit-overflow-scrolling:touch;scrollbar-width:none;
+    }
+    .history-actions::-webkit-scrollbar{display:none}
+    .btn-action-sm{
+      padding:6px 10px;font-size:9px;border:none;border-radius:20px;cursor:pointer;font-weight:500;
+      display:flex;align-items:center;gap:3px;transition:var(--transition-bounce);
+      letter-spacing:0.2px;white-space:nowrap;flex-shrink:0;
+    }
+    .btn-action-sm:hover{transform:translateY(-2px)}
+    .btn-action-sm:active{transform:scale(0.9)}
+    .btn-action-preview{background:var(--success-light);color:#065f46}
+    .btn-action-preview:hover{background:#a7f3d0;box-shadow:var(--success-glow) 0 0 18px}
+    .btn-action-share{background:#e0f2fe;color:#0369a1}
+    .btn-action-share:hover{background:#bae6fd;box-shadow:0 0 18px rgba(3,105,161,0.25)}
+    .btn-action-edit{background:var(--warning-light);color:#92400e}
+    .btn-action-edit:hover{background:#fde68a;box-shadow:0 0 18px rgba(217,119,6,0.25)}
+    .btn-action-delete{background:var(--danger-light);color:#991b1b}
+    .btn-action-delete:hover{background:#fecaca;box-shadow:var(--danger-glow) 0 0 18px}
+    .btn-action-ai{
+      background:linear-gradient(135deg,#4285f4,#34a853,#fbbc05,#ea4335);color:white;
+      font-weight:600;letter-spacing:0.3px;
+    }
+    .btn-action-ai:hover{box-shadow:0 0 20px rgba(66,133,244,0.4)}
+
+    /* Modals */
+    .modal-overlay{
+      position:fixed;inset:0;background:rgba(15,23,42,0.8);backdrop-filter:blur(8px);
+      display:flex;align-items:center;justify-content:center;z-index:1000;padding:20px;
+      animation:overlayFadeIn 0.3s ease;
+    }
+    @keyframes overlayFadeIn{from{opacity:0}to{opacity:1}}
+    .modal-dialog{
+      background:white;border-radius:var(--radius-xl);width:100%;max-width:440px;max-height:88vh;
+      overflow-y:auto;box-shadow:var(--shadow-xl),0 0 60px rgba(0,0,0,0.25);
+      animation:modalBounceIn 0.5s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .modal-dialog.large-modal{max-width:480px}
+    @keyframes modalBounceIn{
+      from{transform:scale(0.8) translateY(40px);opacity:0}
+      to{transform:scale(1) translateY(0);opacity:1}
+    }
+    .modal-header{
+      padding:14px 18px;border-bottom:1px solid var(--gray-200);display:flex;
+      justify-content:space-between;align-items:center;font-weight:600;font-size:14px;
+      color:var(--gray-900);position:sticky;top:0;background:white;
+      border-radius:var(--radius-xl) var(--radius-xl) 0 0;z-index:1;
+    }
+    .modal-close{
+      width:30px;height:30px;border-radius:50%;border:none;background:var(--gray-100);
+      cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;
+      color:var(--gray-500);transition:var(--transition-bounce);
+    }
+    .modal-close:hover{background:var(--gray-200);color:var(--gray-900);transform:rotate(90deg)}
+    .modal-body{padding:16px}
+    .modal-footer{padding:12px 18px;border-top:1px solid var(--gray-200);display:flex;gap:6px;justify-content:flex-end}
+    .btn-modal{
+      padding:8px 18px;border:none;border-radius:var(--radius);font-weight:500;cursor:pointer;
+      font-size:11px;transition:var(--transition-bounce);
+    }
+    .btn-modal-cancel{background:var(--gray-100);color:var(--gray-700)}
+    .btn-modal-cancel:hover{background:var(--gray-200)}
+    .btn-modal-danger{background:var(--danger);color:white}
+    .btn-modal-danger:hover{background:#b91c1c}
+    .btn-modal-primary{background:var(--primary);color:white}
+    .btn-modal-primary:hover{background:var(--primary-dark)}
+    .btn-modal-image{background:linear-gradient(135deg,#10a37f,#0d8c6f);color:white}
+    .btn-modal-image:hover{background:linear-gradient(135deg,#0d8c6f,#0a7a5f);box-shadow:0 4px 15px rgba(16,163,127,0.4)}
+
+    /* Full Screen Edit Page */
+    .full-edit-page{
+      position:fixed;inset:0;background:white;z-index:999;display:none;flex-direction:column;
+      animation:editSlideIn 0.4s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    @keyframes editSlideIn{
+      from{transform:translateX(100%)}
+      to{transform:translateX(0)}
+    }
+    .full-edit-page.active{display:flex}
+    .edit-page-header{
+      background:linear-gradient(135deg,#0f172a 0%,#1a2744 50%,#0f172a 100%);
+      color:white;padding:14px 18px;display:flex;align-items:center;gap:12px;
+      box-shadow:var(--shadow-lg);
+    }
+    .edit-page-header .back-btn{
+      width:34px;height:34px;background:rgba(255,255,255,0.15);border:none;border-radius:50%;
+      color:white;font-size:18px;cursor:pointer;display:flex;align-items:center;
+      justify-content:center;transition:var(--transition-bounce);
+    }
+    .edit-page-header .back-btn:hover{background:rgba(255,255,255,0.25);transform:scale(1.1)}
+    .edit-page-body{
+      flex:1;overflow-y:auto;padding:16px;
+    }
+
+    /* Point Selector Modal */
+    .point-selector-modal{
+      position:fixed;inset:0;background:rgba(15,23,42,0.85);backdrop-filter:blur(8px);
+      display:none;align-items:center;justify-content:center;z-index:1001;
+    }
+    .point-selector-modal.show{display:flex}
+    .point-selector-dialog{
+      background:white;border-radius:var(--radius-xl);width:92%;max-width:450px;max-height:75vh;
+      overflow:hidden;display:flex;flex-direction:column;animation:modalBounceIn 0.5s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .point-selector-header{
+      padding:12px 16px;border-bottom:1px solid var(--gray-200);display:flex;
+      justify-content:space-between;align-items:center;font-weight:600;font-size:13px;
+    }
+    .point-selector-search{
+      padding:10px 16px;border-bottom:1px solid var(--gray-100);
+    }
+    .point-selector-search input{
+      width:100%;padding:8px 12px;border:1.5px solid var(--gray-200);border-radius:var(--radius);
+      font-size:11px;outline:none;
+    }
+    .point-selector-list{
+      flex:1;overflow-y:auto;padding:8px;
+    }
+    .point-selector-item{
+      padding:10px 14px;cursor:pointer;border-radius:var(--radius);font-size:11px;
+      transition:var(--transition);border-bottom:1px solid var(--gray-50);
+      display:flex;align-items:center;gap:8px;
+    }
+    .point-selector-item:hover{background:var(--purple-light);color:var(--purple)}
+    .point-selector-item:active{transform:scale(0.98)}
+
+    /* Platform Preview */
+    .platform-preview-tabs{
+      display:flex;gap:3px;margin-bottom:10px;overflow-x:auto;padding-bottom:3px;
+      -webkit-overflow-scrolling:touch;
+    }
+    .platform-tab{
+      padding:6px 11px;border:1px solid var(--gray-200);border-radius:20px;font-size:9px;
+      font-weight:500;cursor:pointer;white-space:nowrap;background:white;
+      transition:var(--transition-bounce);flex-shrink:0;
+    }
+    .platform-tab.active{background:var(--primary);color:white;border-color:var(--primary);box-shadow:0 2px 10px rgba(37,99,235,0.3)}
+    .platform-tab:hover:not(.active){background:var(--gray-50);border-color:var(--gray-300)}
+    .platform-preview-content{
+      background:var(--gray-50);border-radius:var(--radius);padding:12px;min-height:140px;
+      max-height:280px;overflow-y:auto;font-size:11px;line-height:1.6;white-space:pre-wrap;
+      border:1px solid var(--gray-200);
+    }
+    .whatsapp-preview{background:#e7f8e7;border-left:4px solid #25D366}
+    .telegram-preview{background:#e8f4fd;border-left:4px solid #0088cc}
+    .instagram-preview{background:#fdf2f8;border-left:4px solid #E1306C}
+    .twitter-preview{background:#f0f7ff;border-left:4px solid #1DA1F2}
+    .youtube-preview{background:#fff0f0;border-left:4px solid #FF0000}
+    .snapchat-preview{background:#fffbeb;border-left:4px solid #FFFC00}
+
+    /* Share Grid */
+    .share-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    .share-option{
+      display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;
+      border:1px solid var(--gray-200);border-radius:var(--radius);cursor:pointer;
+      transition:var(--transition-bounce);background:white;
+    }
+    .share-option:hover{background:var(--gray-50);border-color:var(--primary);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+    .share-option:active{transform:scale(0.88)}
+    .share-icon-circle{
+      width:40px;height:40px;border-radius:50%;display:flex;align-items:center;
+      justify-content:center;font-size:20px;transition:var(--transition);
+    }
+    .share-option:hover .share-icon-circle{transform:scale(1.12) rotate(-5deg)}
+    .share-label{font-size:8px;font-weight:500;color:var(--gray-600);text-align:center}
+    .bg-wa{background:#dcf8c6;color:#075e54}
+    .bg-wab{background:#e0f2fe;color:#0369a1}
+    .bg-tele{background:#e0f2fe;color:#0088cc}
+    .bg-insta{background:#fce7f3;color:#be185d}
+    .bg-twitter{background:#e0f2fe;color:#1d9bf0}
+    .bg-yt{background:#fee2e2;color:#dc2626}
+    .bg-snap{background:#fef3c7;color:#b45309}
+    .bg-copy{background:#f1f5f9;color:#475569}
+    .bg-linkedin{background:#e0f2fe;color:#0a66c2}
+    .bg-pinterest{background:#fee2e2;color:#bd081c}
+
+    /* AI Grid */
+    .ai-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+    .ai-option{
+      padding:12px;border:1.5px solid var(--gray-200);border-radius:var(--radius);
+      cursor:pointer;text-align:center;transition:var(--transition-bounce);background:white;
+    }
+    .ai-option:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+    .ai-option:active{transform:scale(0.95)}
+    .ai-icon{font-size:28px;margin-bottom:4px}
+
+    /* Category Suggestions */
+    .suggestion-container{position:relative;margin-top:4px}
+    .category-suggestions-list{
+      background:white;border:1.5px solid var(--gray-200);border-radius:var(--radius);
+      box-shadow:var(--shadow-lg);max-height:200px;overflow-y:auto;display:none;
+      animation:dropdownSlide 0.25s ease;
+    }
+    .category-suggestions-list.show{display:block}
+    @keyframes dropdownSlide{
+      from{opacity:0;transform:translateY(-8px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    .suggestion-item{
+      padding:10px 14px;cursor:pointer;font-size:12px;transition:var(--transition);
+      border-bottom:1px solid var(--gray-100);display:flex;align-items:center;
+      justify-content:space-between;gap:6px;
+    }
+    .suggestion-item:last-child{border-bottom:none}
+    .suggestion-item:hover{background:var(--primary-light);color:var(--primary)}
+    .suggestion-item.custom-suggestion{color:var(--purple);font-weight:500}
+    .suggestion-badge{font-size:8px;padding:2px 7px;border-radius:12px;font-weight:600;white-space:nowrap}
+    .badge-custom{background:var(--purple-light);color:var(--purple)}
+    .badge-new{background:#d1fae5;color:#065f46}
+
+    /* Toast */
+    .toast-container{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);z-index:2000;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+    .toast{
+      background:var(--gray-900);color:white;padding:10px 18px;border-radius:25px;font-weight:500;
+      font-size:11px;box-shadow:var(--shadow-lg);animation:toastPopIn 0.5s cubic-bezier(0.68,-0.55,0.265,1.55);
+      pointer-events:auto;white-space:nowrap;display:flex;align-items:center;gap:6px;
+    }
+    @keyframes toastPopIn{
+      from{transform:translateY(30px) scale(0.7);opacity:0}
+      to{transform:translateY(0) scale(1);opacity:1}
+    }
+    .toast.success{border-left:3px solid #10b981}
+    .toast.error{border-left:3px solid #ef4444}
+    .toast.info{border-left:3px solid #3b82f6}
+
+    .empty-state{
+      text-align:center;padding:40px 20px;color:var(--gray-400);animation:fadeInUp 0.6s ease;
+    }
+    @keyframes fadeInUp{
+      from{opacity:0;transform:translateY(20px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    .empty-state .material-icons{font-size:40px;display:block;margin-bottom:8px;opacity:0.4}
+    .empty-state h4{font-size:13px;color:var(--gray-600);margin-bottom:3px}
+    .empty-state p{font-size:10px}
+
+    .loading-spinner{display:flex;flex-direction:column;align-items:center;padding:30px}
+    .spinner{width:28px;height:28px;border:3px solid var(--gray-200);border-top-color:var(--primary);border-radius:50%;animation:spin 0.7s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+
+    @media(max-width:380px){
+      .form-row{grid-template-columns:1fr}
+      .share-grid{grid-template-columns:repeat(3,1fr)}
+      .ai-grid{grid-template-columns:1fr}
+    }
+
+    /* Real Platform Preview */
+    .real-preview-overlay{
+      position:fixed;inset:0;background:rgba(15,23,42,0.9);backdrop-filter:blur(10px);
+      display:none;align-items:center;justify-content:center;z-index:1002;
+    }
+    .real-preview-overlay.show{display:flex}
+    .real-preview-card{
+      background:white;border-radius:var(--radius-xl);width:92%;max-width:380px;
+      max-height:80vh;overflow:hidden;display:flex;flex-direction:column;
+      animation:modalBounceIn 0.5s cubic-bezier(0.34,1.56,0.64,1);
+      box-shadow:0 25px 80px rgba(0,0,0,0.4);
+    }
+    .real-preview-header{
+      padding:12px 16px;background:var(--gray-900);color:white;display:flex;
+      justify-content:space-between;align-items:center;
+    }
+    .real-preview-body{
+      flex:1;overflow-y:auto;padding:16px;font-size:11px;line-height:1.7;
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-container">
+  <div class="app-header">
+    <div class="header-top">
+      <div class="logo-section">
+        <div class="logo-icon">📋</div>
+        <div class="logo-text">
+          <h1>Digital Dost</h1>
+          <span>Centre</span>
+        </div>
+      </div>
+      <div class="header-badge">⚡ 24x7 Active</div>
+    </div>
+    <div class="nav-tabs">
+      <button class="nav-tab active" onclick="switchTab('generate')">
+        <span class="material-icons">edit_note</span>
+        <span>Generate</span>
+      </button>
+      <button class="nav-tab" onclick="switchTab('history')">
+        <span class="material-icons">history</span>
+        <span>History</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="app-content" id="appContent">
+    <!-- Generate Panel -->
+    <div id="generatePanel" class="panel active">
+      <input type="hidden" id="editingPostId" value="">
+
+      <!-- Branding Text Selector -->
+      <div class="card">
+        <div class="card-header">
+          <div class="icon-circle icon-green">✨</div>
+          Branding Text Select
+        </div>
+        <div class="branding-selector">
+          <select class="form-select" id="brandingTextSelect" onchange="handleBrandingChange()"></select>
+          <button class="btn-add-category" onclick="openAddBrandingModal()" title="Add Custom Branding">+</button>
+        </div>
+        <input type="text" class="form-input" id="brandingTextCustom" placeholder="Or type custom branding text..." style="margin-top:6px;font-size:11px;" oninput="updateBrandingPreview()">
+      </div>
+
+      <!-- Category -->
+      <div class="card">
+        <div class="card-header">
+          <div class="icon-circle icon-blue">📂</div>
+          Select Category
+        </div>
+        <div class="category-wrapper">
+          <select class="form-select" id="postCategory" onchange="handleCategoryChange()"></select>
+          <button class="btn-add-category" onclick="openAddCategoryModal()" title="Add New Category">+</button>
+        </div>
+        <!-- Sub Category Input -->
+        <div class="sub-category-wrapper">
+          <input type="text" class="form-input sub-category-input" id="subCategoryInput" 
+                 placeholder="Edit sub-category / विवरण बदलें..." 
+                 onfocus="this.select()">
+        </div>
+      </div>
+
+      <!-- Post Details -->
+      <div class="card">
+        <div class="card-header">
+          <div class="icon-circle icon-blue">📝</div>
+          Post Details
+        </div>
+        <div class="form-group">
+          <label class="form-label">🔥 Post Title <span class="required">*</span></label>
+          <input type="text" class="form-input" id="mainTitle" placeholder="e.g., SSC CGL Recruitment 2026">
+        </div>
+        <div id="dynamicFields"></div>
+        <div class="form-group">
+          <label class="form-label">📝 Short Description</label>
+          <textarea class="form-textarea" id="shortDescription" rows="2" placeholder="Brief description (optional)"></textarea>
+        </div>
+      </div>
+
+      <!-- Important Dates -->
+      <div class="card">
+        <div class="card-header">
+          <div class="icon-circle icon-orange">📅</div>
+          Important Dates
+        </div>
+        <div id="extraDatesContainer">
+          <div class="dynamic-row">
+            <input type="text" placeholder="Label" class="input-sm" value="Application Start">
+            <input type="date" class="input-sm input-sm-wide">
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+          <div class="dynamic-row">
+            <input type="text" placeholder="Label" class="input-sm" value="Last Date">
+            <input type="date" class="input-sm input-sm-wide">
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+        </div>
+        <div class="row-actions">
+          <button class="btn-add-row" onclick="addDynamicRow('extraDatesContainer','date')">
+            <span class="material-icons" style="font-size:13px">add</span> Add Date
+          </button>
+          <button class="btn-clear-rows" onclick="clearContainer('extraDatesContainer','date')">
+            <span class="material-icons" style="font-size:13px">clear_all</span> Clear
+          </button>
+        </div>
+      </div>
+
+      <!-- Fee Details -->
+      <div class="card" id="feeSection" style="display:none;">
+        <div class="card-header">
+          <div class="icon-circle icon-green">💰</div>
+          Fee Details
+        </div>
+        <div id="feeContainer">
+          <div class="dynamic-row">
+            <input type="text" placeholder="Category" class="input-sm" value="General / OBC">
+            <input type="text" placeholder="Fee" class="input-sm input-sm-wide">
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+          <div class="dynamic-row">
+            <input type="text" placeholder="Category" class="input-sm" value="SC / ST">
+            <input type="text" placeholder="Fee" class="input-sm input-sm-wide">
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+        </div>
+        <div class="row-actions">
+          <button class="btn-add-row" onclick="addDynamicRow('feeContainer','fee')">
+            <span class="material-icons" style="font-size:13px">add</span> Add Fee
+          </button>
+          <button class="btn-clear-rows" onclick="clearContainer('feeContainer','fee')">
+            <span class="material-icons" style="font-size:13px">clear_all</span> Clear
+          </button>
+        </div>
+      </div>
+
+      <!-- Important Points with Description -->
+      <div class="card">
+        <div class="card-header">
+          <div class="icon-circle icon-purple">📌</div>
+          Important Points
+        </div>
+        <!-- Language Toggle -->
+        <div class="lang-toggle">
+          <button class="lang-btn active" onclick="switchPointLang('hi', this)">🇮🇳 हिंदी</button>
+          <button class="lang-btn" onclick="switchPointLang('en', this)">🇬🇧 English</button>
+        </div>
+        <div class="form-group">
+          <label class="form-label">📝 Points Description (Optional)</label>
+          <input type="text" class="form-input" id="pointsDescription" placeholder="e.g., Required Documents / आवश्यक दस्तावेज">
+        </div>
+        <div id="bulletContainer">
+          <div class="dynamic-row">
+            <span style="color:#7c3aed;font-weight:bold;margin:0 4px;">●</span>
+            <input type="text" placeholder="e.g., Aadhar Card" class="input-sm point-input" style="flex:1">
+            <button type="button" class="btn-smart-point" onclick="openPointSelector(this)">+</button>
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+          <div class="dynamic-row">
+            <span style="color:#7c3aed;font-weight:bold;margin:0 4px;">●</span>
+            <input type="text" placeholder="e.g., 10th Marksheet" class="input-sm point-input" style="flex:1">
+            <button type="button" class="btn-smart-point" onclick="openPointSelector(this)">+</button>
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+          <div class="dynamic-row">
+            <span style="color:#7c3aed;font-weight:bold;margin:0 4px;">●</span>
+            <input type="text" placeholder="e.g., 12th Marksheet" class="input-sm point-input" style="flex:1">
+            <button type="button" class="btn-smart-point" onclick="openPointSelector(this)">+</button>
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+        </div>
+        <div class="row-actions">
+          <button class="btn-add-row" onclick="addDynamicRow('bulletContainer','bullet')">
+            <span class="material-icons" style="font-size:13px">add</span> Add Point
+          </button>
+          <button class="btn-clear-rows" onclick="clearContainer('bulletContainer','bullet')">
+            <span class="material-icons" style="font-size:13px">clear_all</span> Clear
+          </button>
+        </div>
+      </div>
+
+      <!-- Important Links -->
+      <div class="card">
+        <div class="card-header">
+          <div class="icon-circle icon-blue">🔗</div>
+          Important Links
+        </div>
+        <div id="linksContainer">
+          <div class="dynamic-row">
+            <input type="text" placeholder="Link Name" class="input-sm" value="Official Website">
+            <input type="url" placeholder="https://..." class="input-sm input-sm-wide">
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+          <div class="dynamic-row">
+            <input type="text" placeholder="Link Name" class="input-sm" value="Telegram Channel">
+            <input type="url" placeholder="https://..." class="input-sm input-sm-wide">
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+          <div class="dynamic-row">
+            <input type="text" placeholder="Link Name" class="input-sm" value="YouTube Channel">
+            <input type="url" placeholder="https://..." class="input-sm input-sm-wide">
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+          <div class="dynamic-row">
+            <input type="text" placeholder="Link Name" class="input-sm" value="WhatsApp Group">
+            <input type="url" placeholder="https://..." class="input-sm input-sm-wide">
+            <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>
+          </div>
+        </div>
+        <div class="row-actions">
+          <button class="btn-add-row" onclick="addDynamicRow('linksContainer','link')">
+            <span class="material-icons" style="font-size:13px">add</span> Add Link
+          </button>
+          <button class="btn-clear-rows" onclick="clearContainer('linksContainer','link')">
+            <span class="material-icons" style="font-size:13px">clear_all</span> Clear
+          </button>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info-card">
+        <div class="contact-info-header">
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span class="material-icons" style="font-size:16px;color:#2563eb;">support_agent</span>
+            Digital Dost Centre
+          </div>
+          <button class="btn-contact-history" onclick="openContactHistory()">
+            <span class="material-icons" style="font-size:11px;">history</span> History
+          </button>
+        </div>
+        <div class="contact-editable-row" id="phoneRow" onclick="document.getElementById('contactPhoneInput').focus()">
+          <div class="contact-icon-small" style="background:#dcf8c6;color:#075e54;">📱</div>
+          <div style="flex:1;">
+            <div style="font-size:8px;color:var(--gray-500);margin-bottom:1px;">Apply करने के लिए संपर्क करें</div>
+            <label style="font-size:9px;color:#2563eb;display:flex;align-items:center;gap:4px;margin-top:2px;">
+              <input type="checkbox" id="showPhoneCheckbox" checked>
+              Show Number
+            </label>
+            <input type="text" class="contact-input-edit phone-highlight" id="contactPhoneInput" value="91XXXXXXXXXX" placeholder="Enter phone number" onfocus="showContactHistoryDropdown('phone')" oninput="saveContactToHistory('phone')">
+          </div>
+          <span class="history-badge">📋</span>
+        </div>
+        <div class="contact-history-dropdown" id="phoneHistoryDropdown"></div>
+        <div class="contact-editable-row" id="emailRow" onclick="document.getElementById('contactEmailInput').focus()">
+          <div class="contact-icon-small" style="background:#e0f2fe;color:#0369a1;">📧</div>
+          <div style="flex:1;">
+            <div style="font-size:8px;color:var(--gray-500);margin-bottom:1px;">Details के लिए Mail करें</div>
+            <label style="font-size:9px;color:#2563eb;display:flex;align-items:center;gap:4px;margin-top:2px;">
+              <input type="checkbox" id="showEmailCheckbox" checked>
+              Show Email
+            </label>
+            <input type="email" class="contact-input-edit" id="contactEmailInput" value="digitaldost@example.com" placeholder="Enter email" onfocus="showContactHistoryDropdown('email')" oninput="saveContactToHistory('email')">
+          </div>
+          <span class="history-badge">📋</span>
+        </div>
+        <div class="contact-history-dropdown" id="emailHistoryDropdown"></div>
+        <div class="contact-edit-hint">✏️ Tap to edit contact details</div>
+      </div>
+
+      <button class="btn-primary" id="btnSubmitForm" onclick="processPostData()" style="margin-top:8px;">
+        <span class="material-icons">bolt</span> Generate & Save Post
+      </button>
+
+      <div class="preview-box" id="previewArea" style="display:none;">
+        <div class="preview-content" id="msgContent"></div>
+        <div class="preview-actions">
+          <button class="btn-preview-action btn-copy" onclick="copyFromPreview()">
+            <span class="material-icons" style="font-size:13px">content_copy</span> Copy
+          </button>
+          <button class="btn-preview-action btn-share" onclick="shareFromPreview()">
+            <span class="material-icons" style="font-size:13px">share</span> Share
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- History Panel -->
+    <div id="historyPanel" class="panel">
+      <div class="history-header-actions">
+        <div class="history-title-section">
+          <h3>📚 Post History</h3>
+          <span>All your generated posts</span>
+        </div>
+        <button class="btn-delete-all" onclick="openDeleteAllDialog()">
+          <span class="material-icons" style="font-size:13px">delete_sweep</span> Delete All
+        </button>
+      </div>
+      <div id="historyList">
+        <div class="loading-spinner"><div class="spinner"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Full Screen Edit Page -->
+<div class="full-edit-page" id="fullEditPage">
+  <div class="edit-page-header">
+    <button class="back-btn" onclick="closeFullEdit()">
+      <span class="material-icons">arrow_back</span>
+    </button>
+    <div>
+      <div style="font-weight:700;font-size:14px;">✏️ Edit Post</div>
+      <div style="font-size:9px;opacity:0.7;">Full editing mode</div>
+    </div>
+  </div>
+  <div class="edit-page-body" id="fullEditBody"></div>
+  <div style="padding:12px 16px;border-top:1px solid var(--gray-200);display:flex;gap:8px;">
+    <button class="btn-modal btn-modal-cancel" style="flex:1;" onclick="closeFullEdit()">Cancel</button>
+    <button class="btn-modal btn-modal-primary" style="flex:1;" onclick="saveFullEditChanges()">💾 Save Changes</button>
+  </div>
+</div>
+
+<!-- Point Selector Modal -->
+<div class="point-selector-modal" id="pointSelectorModal">
+  <div class="point-selector-dialog">
+    <div class="point-selector-header">
+      <span>📋 Select Point</span>
+      <button class="modal-close" onclick="closePointSelector()">✕</button>
+    </div>
+    <div class="lang-toggle" style="margin:8px 16px;">
+      <button class="lang-btn active" onclick="switchPointLang('hi', this)">🇮🇳 हिंदी</button>
+      <button class="lang-btn" onclick="switchPointLang('en', this)">🇬🇧 English</button>
+    </div>
+    <div class="point-selector-search">
+      <input type="text" id="pointSearchInput" placeholder="Search points..." oninput="filterPoints()">
+    </div>
+    <div class="point-selector-list" id="pointSelectorList"></div>
+  </div>
+</div>
+
+<!-- Preview Modal -->
+<div class="modal-overlay" id="previewModal" style="display:none;">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <span>👁️ Platform Preview</span>
+      <button class="modal-close" onclick="closeModals()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="platform-preview-tabs" id="platformTabs"></div>
+      <div class="platform-preview-content" id="platformPreviewContent"></div>
+    </div>
+    <div class="modal-footer" style="flex-wrap:wrap;gap:6px;">
+      <button class="btn-modal btn-modal-cancel" onclick="closeModals()">Close</button>
+      <button class="btn-modal btn-modal-image" onclick="generateImageViaChatGPT()">🖼️ Generate Image</button>
+      <button class="btn-modal btn-modal-primary" id="previewShareBtn">
+        <span class="material-icons" style="font-size:13px">share</span> Share
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Real Preview Overlay -->
+<div class="real-preview-overlay" id="realPreviewOverlay">
+  <div class="real-preview-card">
+    <div class="real-preview-header">
+      <span id="realPreviewPlatform">📱 Preview</span>
+      <button style="background:none;border:none;color:white;font-size:18px;cursor:pointer;" onclick="closeRealPreview()">✕</button>
+    </div>
+    <div class="real-preview-body" id="realPreviewBody"></div>
+  </div>
+</div>
+
+<!-- Delete Modal -->
+<div class="modal-overlay" id="deleteModal" style="display:none;">
+  <div class="modal-dialog" style="max-width:340px;">
+    <div class="modal-header"><span>🗑️ Confirm</span><button class="modal-close" onclick="closeModals()">✕</button></div>
+    <div class="modal-body" style="text-align:center;">
+      <span style="font-size:45px;display:block;margin-bottom:6px;">⚠️</span>
+      <h4>Delete this post?</h4>
+      <p style="font-size:10px;color:var(--gray-500);">Cannot be undone.</p>
+    </div>
+    <div class="modal-footer" style="justify-content:center;">
+      <button class="btn-modal btn-modal-cancel" onclick="closeModals()">Cancel</button>
+      <button class="btn-modal btn-modal-danger" id="confirmDelBtn">Delete</button>
+    </div>
+  </div>
+</div>
+
+<!-- Delete All Modal -->
+<div class="modal-overlay" id="deleteAllModal" style="display:none;">
+  <div class="modal-dialog" style="max-width:340px;">
+    <div class="modal-header"><span>⚠️ Delete All</span><button class="modal-close" onclick="closeModals()">✕</button></div>
+    <div class="modal-body" style="text-align:center;">
+      <span style="font-size:45px;display:block;margin-bottom:6px;">🗑️</span>
+      <h4 style="color:var(--danger);">Delete ALL posts?</h4>
+      <p style="font-size:10px;color:var(--gray-500);">Permanent action.</p>
+    </div>
+    <div class="modal-footer" style="justify-content:center;">
+      <button class="btn-modal btn-modal-cancel" onclick="closeModals()">Cancel</button>
+      <button class="btn-modal btn-modal-danger" id="confirmDelAllBtn">Delete All</button>
+    </div>
+  </div>
+</div>
+
+<!-- Share Modal -->
+<div class="modal-overlay" id="shareModal" style="display:none;">
+  <div class="modal-dialog">
+    <div class="modal-header"><span>📤 Share</span><button class="modal-close" onclick="closeModals()">✕</button></div>
+    <div class="modal-body">
+      <div class="share-grid" id="shareGrid"></div>
+      <button class="btn-preview-action" style="margin-top:10px;background:var(--purple-light);color:var(--purple);" onclick="openRealPreviewFromShare()">
+        <span class="material-icons" style="font-size:13px">visibility</span> Real Preview
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- AI Modal -->
+<div class="modal-overlay" id="aiModal" style="display:none;">
+  <div class="modal-dialog">
+    <div class="modal-header"><span>🤖 AI Video Generator</span><button class="modal-close" onclick="closeModals()">✕</button></div>
+    <div class="modal-body">
+      <p style="font-size:10px;color:var(--gray-500);margin-bottom:12px;">Select AI platform to generate video from post content</p>
+      <div class="ai-grid" id="aiGrid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Add Category Modal -->
+<div class="modal-overlay" id="addCategoryModal" style="display:none;">
+  <div class="modal-dialog large-modal">
+    <div class="modal-header"><span>➕ New Category</span><button class="modal-close" onclick="closeModals()">✕</button></div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label class="form-label">Category Name</label>
+        <input type="text" class="form-input" id="newCategoryInput" placeholder="Type category..." oninput="showCategorySuggestions()" onfocus="showCategorySuggestions()" style="font-size:13px;padding:10px;">
+      </div>
+      <div class="suggestion-container"><div class="category-suggestions-list" id="addCategorySuggestions"></div></div>
+      <p style="font-size:9px;color:var(--gray-400);margin-top:6px;">💡 Type to see suggestions</p>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-modal btn-modal-cancel" onclick="closeModals()">Cancel</button>
+      <button class="btn-modal btn-modal-primary" onclick="addCustomCategory()">✅ Add</button>
+    </div>
+  </div>
+</div>
+
+<!-- Add Branding Modal -->
+<div class="modal-overlay" id="addBrandingModal" style="display:none;">
+  <div class="modal-dialog" style="max-width:400px;">
+    <div class="modal-header"><span>✨ Add Branding Text</span><button class="modal-close" onclick="closeModals()">✕</button></div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label class="form-label">Branding Text</label>
+        <input type="text" class="form-input" id="newBrandingInput" placeholder="e.g., Digital Dost Centre" style="font-size:13px;padding:10px;">
+      </div>
+      <p style="font-size:9px;color:var(--gray-400);">यह text post के नीचे show होगा</p>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-modal btn-modal-cancel" onclick="closeModals()">Cancel</button>
+      <button class="btn-modal btn-modal-primary" onclick="addCustomBranding()">✅ Add</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script>
+  // ==================== STATE ====================
+  const STORAGE_KEY = 'ddc_final_posts';
+  const CATEGORY_STORAGE_KEY = 'ddc_final_categories';
+  const BRANDING_STORAGE_KEY = 'ddc_final_brandings';
+  const CONTACT_HISTORY_KEY = 'ddc_contact_history';
+  
+  let currentPointLang = 'hi';
+  let currentTargetInput = null;
+  let activeGlobalText = "";
+  let pendingDeleteId = null;
+  let currentEditId = null;
+  let shareText = "";
+  let currentPreviewPost = null;
+  let fullEditPostId = null;
+
+  // ==================== SMART POINTS (Hindi + English) ====================
+  const smartPointsHI = [
+    "आधार कार्ड", "10वीं की मार्कशीट", "12वीं की मार्कशीट", "पासपोर्ट साइज फोटो",
+    "हस्ताक्षर (स्कैन)", "जाति प्रमाण पत्र", "निवास प्रमाण पत्र", "आय प्रमाण पत्र",
+    "जन्म प्रमाण पत्र", "मोबाइल नंबर", "ईमेल आईडी", "बैंक पासबुक",
+    "पैन कार्ड", "वोटर आईडी", "ड्राइविंग लाइसेंस", "राशन कार्ड",
+    "विकलांग प्रमाण पत्र", "भूतपूर्व सैनिक प्रमाण पत्र", "EWS प्रमाण पत्र",
+    "OBC प्रमाण पत्र", "SC/ST प्रमाण पत्र", "शैक्षणिक प्रमाण पत्र",
+    "अनुभव प्रमाण पत्र", "चरित्र प्रमाण पत्र", "मेडिकल प्रमाण पत्र",
+    "विवाह प्रमाण पत्र", "तलाक प्रमाण पत्र", "विधवा प्रमाण पत्र",
+    "खेल प्रमाण पत्र", "NCC प्रमाण पत्र", "कंप्यूटर प्रमाण पत्र",
+    "टाइपिंग प्रमाण पत्र", "डिप्लोमा प्रमाण पत्र", "ITI प्रमाण पत्र",
+    "पुलिस सत्यापन", "गैप प्रमाण पत्र", "स्थानांतरण प्रमाण पत्र",
+    "माइग्रेशन प्रमाण पत्र", "बोनाफाइड प्रमाण पत्र", "अंकतालिका",
+    "प्रवेश पत्र", "रिजल्ट कार्ड", "फीस रसीद", "आवेदन पत्र",
+    "स्वघोषणा पत्र", "शपथ पत्र", "नो ऑब्जेक्शन सर्टिफिकेट",
+    "अनापत्ति प्रमाण पत्र", "रिलीविंग लेटर", "नियुक्ति पत्र",
+    "सेवा प्रमाण पत्र", "वेतन प्रमाण पत्र", "पेंशन प्रमाण पत्र",
+    "यू-डाइस कोड", "स्कूल कोड", "कॉलेज कोड", "रजिस्ट्रेशन नंबर",
+    "एनरोलमेंट नंबर", "रोल नंबर", "आवेदन संख्या", "परीक्षा केंद्र",
+    "जिला कोड", "राज्य कोड", "पिन कोड", "बैंक खाता विवरण",
+    "IFSC कोड", "MICR कोड", "UPI आईडी", "GST नंबर", "आधार लिंक",
+    "मोबाइल लिंक", "डिजिटल हस्ताक्षर", "थंब इंप्रेशन", "फिंगरप्रिंट",
+    "रेटिना स्कैन", "बायोमेट्रिक डेटा", "फेस रिकॉग्निशन",
+    "वीडियो KYC", "लाइव फोटो", "सेल्फी विद आईडी", "ऑनलाइन फॉर्म भरें",
+    "ऑफलाइन फॉर्म भरें", "डाक द्वारा आवेदन", "ई-मेल द्वारा आवेदन",
+    "वेबसाइट पर जाएं", "पोर्टल पर लॉगिन करें", "OTP सत्यापन",
+    "कैप्चा भरें", "सबमिट बटन दबाएं", "प्रिंट आउट लें"
+  ];
+
+  const smartPointsEN = [
+    "Aadhar Card", "10th Marksheet", "12th Marksheet", "Passport Size Photo",
+    "Signature (Scanned)", "Caste Certificate", "Residence Certificate", "Income Certificate",
+    "Birth Certificate", "Mobile Number", "Email ID", "Bank Passbook",
+    "PAN Card", "Voter ID", "Driving License", "Ration Card",
+    "Disability Certificate", "Ex-Serviceman Certificate", "EWS Certificate",
+    "OBC Certificate", "SC/ST Certificate", "Educational Certificates",
+    "Experience Certificate", "Character Certificate", "Medical Certificate",
+    "Marriage Certificate", "Divorce Certificate", "Widow Certificate",
+    "Sports Certificate", "NCC Certificate", "Computer Certificate",
+    "Typing Certificate", "Diploma Certificate", "ITI Certificate",
+    "Police Verification", "Gap Certificate", "Transfer Certificate",
+    "Migration Certificate", "Bonafide Certificate", "Mark Sheet",
+    "Admit Card", "Result Card", "Fee Receipt", "Application Form",
+    "Self Declaration", "Affidavit", "No Objection Certificate",
+    "NOC", "Relieving Letter", "Appointment Letter",
+    "Service Certificate", "Salary Certificate", "Pension Certificate",
+    "U-DISE Code", "School Code", "College Code", "Registration Number",
+    "Enrollment Number", "Roll Number", "Application Number", "Exam Center",
+    "District Code", "State Code", "PIN Code", "Bank Account Details",
+    "IFSC Code", "MICR Code", "UPI ID", "GST Number", "Aadhar Link",
+    "Mobile Link", "Digital Signature", "Thumb Impression", "Fingerprint",
+    "Retina Scan", "Biometric Data", "Face Recognition",
+    "Video KYC", "Live Photo", "Selfie with ID", "Fill Online Form",
+    "Fill Offline Form", "Apply by Post", "Apply by Email",
+    "Visit Website", "Login to Portal", "OTP Verification",
+    "Fill Captcha", "Press Submit", "Take Printout"
+  ];
+
+  const allSmartPoints = { hi: smartPointsHI, en: smartPointsEN };
+
+  const defaultBrandings = [
+    "✅ Digital Dost Centre", "✅ डिजिटल दोस्त सेंटर", "✅ आवेदन शुरू",
+    "✅ आवेदन चालू है", "✅ आवेदन शुरू हो चुके हैं", "✅ आवेदन अंतिम तिथि नजदीक",
+    "✅ आवेदन जल्द बंद होगा", "✅ आवेदन समाप्त", "✅ Admit Card Released",
+    "✅ Admit Card Download", "✅ Result Declared", "✅ Result Out",
+    "✅ Answer Key Released", "✅ Admission Open", "✅ Admission Started",
+    "✅ Admission Closing Soon", "✅ New Vacancy", "✅ Latest Vacancy",
+    "✅ Breaking News", "✅ Important Update", "✅ Sarkari Naukri Update",
+    "✅ Latest Job Alert", "✅ Online Form Started", "✅ Registration Open",
+    "✅ Scholarship Open", "✅ Merit List Released", "✅ Exam Date Announced",
+    "✅ Document Verification", "✅ Counseling Started", "✅ Waiting List Released"
+  ];
+
+  const defaultCategories = [
+    "🎟️ Admit Card","🎓 Admission","📊 Result","📚 Syllabus","🔑 Answer Key",
+    "📄 Dummy Card","📁 Document","📰 Latest News","👮 Police","🚂 Railway",
+    "🏦 Bank","🏫 Teaching","⚕️ Medical","🛡️ Defence","🏢 SSC","🎯 UPSC",
+    "📝 BPSC","🏛️ State PCS","💻 IT Jobs","🔧 Engineering","📮 Postal",
+    "🏗️ PWD","🌾 Agriculture","⚡ Electricity","🚌 Transport","🏥 Health",
+    "📊 Data Entry","🔬 Research","🏅 Sports","👶 Anganwadi","🏘️ Panchayati",
+    "💰 Finance","⚖️ Law","🌐 CRPF","🚒 Fire","🏋️ Forest Guard",
+    "📋 Court Clerk","🏆 Scholarship","📱 Online Form","📢 Exam Date",
+    "🏅 Merit List","📋 Cut Off"
+  ];
+
+  let allCategories = [...defaultCategories];
+  let allBrandings = [...defaultBrandings];
+
+  // ==================== INIT ====================
+  function initAll() {
+    const customCats = JSON.parse(localStorage.getItem(CATEGORY_STORAGE_KEY) || '[]');
+    allCategories = [...new Set([...defaultCategories, ...customCats])];
+    populateCategoryDropdown();
+
+    const customBrandings = JSON.parse(localStorage.getItem(BRANDING_STORAGE_KEY) || '[]');
+    allBrandings = [...new Set([...defaultBrandings, ...customBrandings])];
+    populateBrandingDropdown();
+    handleCategoryChange();
+    updateContactHistoryBadges();
+  }
+
+  function populateCategoryDropdown() {
+    const sel = document.getElementById('postCategory');
+    if (!sel) return;
+    const customCats = JSON.parse(localStorage.getItem(CATEGORY_STORAGE_KEY) || '[]');
+    sel.innerHTML = allCategories.map(c => {
+      const isCustom = customCats.includes(c) && !defaultCategories.includes(c);
+      return `<option value="${c}">${c} ${isCustom ? '⭐' : ''}</option>`;
+    }).join('');
+    if (allCategories.length > 0) {
+      sel.value = allCategories[0];
+      updateSubCategoryInput(allCategories[0]);
+    }
+  }
+
+  function populateBrandingDropdown() {
+    const sel = document.getElementById('brandingTextSelect');
+    if (!sel) return;
+    const customBrandings = JSON.parse(localStorage.getItem(BRANDING_STORAGE_KEY) || '[]');
+    sel.innerHTML = allBrandings.map(b => {
+      const isCustom = customBrandings.includes(b) && !defaultBrandings.includes(b);
+      return `<option value="${b}">${b} ${isCustom ? '⭐' : ''}</option>`;
+    }).join('');
+    if (allBrandings.length > 0) sel.value = allBrandings[0];
+    updateBrandingPreview();
+  }
+
+  function updateSubCategoryInput(category) {
+    const input = document.getElementById('subCategoryInput');
+    if (input) {
+      input.value = category;
+      input.setAttribute('data-original', category);
+    }
+  }
+
+  function handleBrandingChange() {
+    const sel = document.getElementById('brandingTextSelect');
+    document.getElementById('brandingTextCustom').value = sel.value;
+  }
+
+  function updateBrandingPreview() {
+    const input = document.getElementById('brandingTextCustom');
+    const select = document.getElementById('brandingTextSelect');
+    const value = input.value.trim().toLowerCase();
+    if (!value) return;
+    const match = allBrandings.find(item => item.toLowerCase().includes(value));
+    if (match) select.value = match;
+  }
+
+  function getPosts() { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
+  function savePosts(posts) { localStorage.setItem(STORAGE_KEY, JSON.stringify(posts)); }
+
+  function isCustomCategory(cat) {
+    const customCats = JSON.parse(localStorage.getItem(CATEGORY_STORAGE_KEY) || '[]');
+    return customCats.includes(cat) && !defaultCategories.includes(cat);
+  }
+
+  // ==================== CONTACT HISTORY ====================
+  function getContactHistory() {
+    return JSON.parse(localStorage.getItem(CONTACT_HISTORY_KEY) || '{"phone":[],"email":[]}');
+  }
+
+  function saveContactHistory(history) {
+    localStorage.setItem(CONTACT_HISTORY_KEY, JSON.stringify(history));
+  }
+
+  function saveContactToHistory(type) {
+    const input = document.getElementById(type === 'phone' ? 'contactPhoneInput' : 'contactEmailInput');
+    if (!input) return;
+    const value = input.value.trim();
+    if (!value || value === '91XXXXXXXXXX' || value === 'digitaldost@example.com') return;
+    
+    const history = getContactHistory();
+    const list = history[type] || [];
+    const newEntry = { value, time: Date.now() };
+    const updated = [newEntry, ...list.filter(item => item.value !== value)].slice(0, 20);
+    history[type] = updated;
+    saveContactHistory(history);
+    updateContactHistoryBadges();
+  }
+
+  function updateContactHistoryBadges() {
+    const history = getContactHistory();
+    const phoneRow = document.getElementById('phoneRow');
+    const emailRow = document.getElementById('emailRow');
+    if (phoneRow) {
+      phoneRow.classList.toggle('has-history', (history.phone || []).length > 0);
+    }
+    if (emailRow) {
+      emailRow.classList.toggle('has-history', (history.email || []).length > 0);
+    }
+  }
+
+  function showContactHistoryDropdown(type) {
+    const history = getContactHistory();
+    const list = history[type] || [];
+    const dropdown = document.getElementById(type === 'phone' ? 'phoneHistoryDropdown' : 'emailHistoryDropdown');
+    if (!dropdown || list.length === 0) return;
+    
+    dropdown.innerHTML = list.map((item, i) => `
+      <div class="contact-history-item" onclick="selectContactFromHistory('${type}', '${escapeAttr(item.value)}')">
+        <span>${escHtml(item.value)}</span>
+        <span class="time">${formatTimeAgo(item.time)}</span>
+      </div>
+    `).join('');
+    dropdown.classList.add('show');
+    
+    setTimeout(() => {
+      document.addEventListener('click', function closeDropdown(e) {
+        if (!dropdown.contains(e.target) && e.target.id !== (type === 'phone' ? 'contactPhoneInput' : 'contactEmailInput')) {
+          dropdown.classList.remove('show');
+          document.removeEventListener('click', closeDropdown);
+        }
+      });
+    }, 100);
+  }
+
+  function selectContactFromHistory(type, value) {
+    const input = document.getElementById(type === 'phone' ? 'contactPhoneInput' : 'contactEmailInput');
+    if (input) {
+      input.value = value;
+      saveContactToHistory(type);
+    }
+    const dropdown = document.getElementById(type === 'phone' ? 'phoneHistoryDropdown' : 'emailHistoryDropdown');
+    if (dropdown) dropdown.classList.remove('show');
+    showToast('📋 Contact selected!', 'success');
+  }
+
+  function openContactHistory() {
+    const history = getContactHistory();
+    const allItems = [
+      ...(history.phone || []).map(item => ({ ...item, type: '📱 Phone' })),
+      ...(history.email || []).map(item => ({ ...item, type: '📧 Email' }))
+    ].sort((a, b) => b.time - a.time).slice(0, 30);
+    
+    if (allItems.length === 0) {
+      showToast('No history yet', 'info');
+      return;
+    }
+    
+    const modal = document.createElement('div');
+    modal.className = 'modal-overlay';
+    modal.style.display = 'flex';
+    modal.innerHTML = `
+      <div class="modal-dialog" style="max-width:400px;">
+        <div class="modal-header">
+          <span>📋 Contact History</span>
+          <button class="modal-close" onclick="this.closest('.modal-overlay').remove()">✕</button>
+        </div>
+        <div class="modal-body" style="max-height:400px;overflow-y:auto;">
+          ${allItems.map(item => `
+            <div class="contact-history-item" onclick="selectContactFromHistory('${item.type.includes('Phone')?'phone':'email'}','${escapeAttr(item.value)}');this.closest('.modal-overlay').remove()" style="cursor:pointer;">
+              <div>
+                <span style="font-size:10px;color:var(--gray-400);">${item.type}</span>
+                <div style="font-weight:500;">${escHtml(item.value)}</div>
+              </div>
+              <span class="time">${formatTimeAgo(item.time)}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+    document.body.appendChild(modal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+  }
+
+  // ==================== TOAST ====================
+  function showToast(message, type = 'info') {
+    const container = document.getElementById('toastContainer');
+    const toast = document.createElement('div');
+    toast.className = `toast ${type}`;
+    const icons = { success: '✅', error: '❌', info: 'ℹ️' };
+    toast.innerHTML = `<span>${icons[type] || 'ℹ️'}</span> ${message}`;
+    container.appendChild(toast);
+    setTimeout(() => { toast.style.opacity = '0'; toast.style.transition = 'opacity 0.3s'; setTimeout(() => toast.remove(), 300); }, 2500);
+  }
+
+  // ==================== MODALS ====================
+  function closeModals() {
+    document.querySelectorAll('.modal-overlay').forEach(m => m.style.display = 'none');
+    document.getElementById('addCategorySuggestions')?.classList.remove('show');
+    pendingDeleteId = null; currentEditId = null; shareText = "";
+  }
+  document.addEventListener('click', (e) => { if (e.target.classList.contains('modal-overlay')) closeModals(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModals(); });
+
+  // ==================== TAB SWITCHING ====================
+  function switchTab(tab) {
+    document.querySelectorAll('.nav-tab').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    if (tab === 'generate') {
+      document.querySelector(".nav-tab[onclick*='generate']").classList.add('active');
+      document.getElementById('generatePanel').classList.add('active');
+    } else {
+      document.querySelector(".nav-tab[onclick*='history']").classList.add('active');
+      document.getElementById('historyPanel').classList.add('active');
+      renderHistory();
+    }
+    document.getElementById('appContent').scrollTop = 0;
+  }
+
+  // ==================== BRANDING ====================
+  function openAddBrandingModal() {
+    document.getElementById('addBrandingModal').style.display = 'flex';
+    document.getElementById('newBrandingInput').value = '';
+    document.getElementById('newBrandingInput').focus();
+  }
+
+  function addCustomBranding() {
+    const input = document.getElementById('newBrandingInput');
+    const val = input.value.trim();
+    if (!val) { showToast('Enter branding text', 'error'); return; }
+    allBrandings.push(val);
+    const customBrandings = JSON.parse(localStorage.getItem(BRANDING_STORAGE_KEY) || '[]');
+    customBrandings.push(val);
+    localStorage.setItem(BRANDING_STORAGE_KEY, JSON.stringify(customBrandings));
+    populateBrandingDropdown();
+    document.getElementById('brandingTextSelect').value = val;
+    document.getElementById('brandingTextCustom').value = val;
+    closeModals();
+    showToast('✅ Branding added!', 'success');
+  }
+
+  // ==================== CATEGORY ====================
+  function showCategorySuggestions() {
+    const input = document.getElementById('newCategoryInput');
+    const suggestionsDiv = document.getElementById('addCategorySuggestions');
+    if (!input || !suggestionsDiv) return;
+    const query = input.value.toLowerCase().trim();
+    const customCats = JSON.parse(localStorage.getItem(CATEGORY_STORAGE_KEY) || '[]');
+    let filtered = allCategories;
+    if (query) filtered = allCategories.filter(c => c.toLowerCase().includes(query));
+    if (query && !allCategories.some(c => c.toLowerCase() === query)) filtered.unshift(query);
+    if (filtered.length === 0 && !query) { suggestionsDiv.classList.remove('show'); return; }
+    suggestionsDiv.innerHTML = filtered.slice(0, 10).map(c => {
+      const isCustom = customCats.includes(c) && !defaultCategories.includes(c);
+      const isNew = query && !allCategories.some(ex => ex.toLowerCase() === c.toLowerCase());
+      return `<div class="suggestion-item ${isCustom?'custom-suggestion':''}" onclick="selectSuggestedCategory('${escapeAttr(c)}')"><span>${escHtml(c)}</span><span class="suggestion-badge ${isCustom?'badge-custom':isNew?'badge-new':''}" style="${!isCustom&&!isNew?'display:none':''}">${isCustom?'⭐ Custom':isNew?'+ New':''}</span></div>`;
+    }).join('');
+    suggestionsDiv.classList.add('show');
+  }
+
+  function selectSuggestedCategory(cat) {
+    document.getElementById('newCategoryInput').value = cat;
+    document.getElementById('addCategorySuggestions').classList.remove('show');
+  }
+
+  function escHtml(s) { if(!s) return ''; const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+  function escapeAttr(s) { if(!s) return ''; return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  function openAddCategoryModal() {
+    document.getElementById('addCategoryModal').style.display = 'flex';
+    document.getElementById('newCategoryInput').value = '';
+    document.getElementById('newCategoryInput').focus();
+    document.getElementById('addCategorySuggestions').classList.remove('show');
+    setTimeout(() => showCategorySuggestions(), 100);
+  }
+
+  function addCustomCategory() {
+    const input = document.getElementById('newCategoryInput');
+    const val = input.value.trim();
+    if (!val) { showToast('Enter category name', 'error'); return; }
+    if (allCategories.includes(val)) {
+      document.getElementById('postCategory').value = val;
+      handleCategoryChange();
+      showToast('Category selected!', 'info');
+      closeModals(); return;
+    }
+    allCategories.push(val);
+    const customCats = JSON.parse(localStorage.getItem(CATEGORY_STORAGE_KEY) || '[]');
+    customCats.push(val);
+    localStorage.setItem(CATEGORY_STORAGE_KEY, JSON.stringify(customCats));
+    populateCategoryDropdown();
+    document.getElementById('postCategory').value = val;
+    handleCategoryChange();
+    closeModals();
+    showToast('✅ Category created!', 'success');
+  }
+
+  function handleCategoryChange() {
+    const cat = document.getElementById('postCategory')?.value || '';
+    updateSubCategoryInput(cat);
+    const container = document.getElementById('dynamicFields');
+    const feeSection = document.getElementById('feeSection');
+    if (!container) return;
+    container.innerHTML = '';
+    
+    if (cat.includes('Admission') || cat.includes('Registration') || cat.includes('Online Form')) {
+      feeSection.style.display = 'block';
+      container.innerHTML = `
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">📅 Start Date</label>
+            <input type="date" class="form-input" id="field_start_date">
+          </div>
+          <div class="form-group">
+            <label class="form-label">⚠️ Last Date</label>
+            <input type="date" class="form-input" id="field_end_date">
+          </div>
+        </div>`;
+    } else if (cat.includes('Admit Card') || cat.includes('Dummy Card') || cat.includes('Exam Date')) {
+      feeSection.style.display = 'none';
+      container.innerHTML = `
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">📅 Exam Start Date</label>
+            <input type="date" class="form-input" id="field_exam_start">
+          </div>
+          <div class="form-group">
+            <label class="form-label">📅 Exam End Date</label>
+            <input type="date" class="form-input" id="field_exam_end">
+          </div>
+        </div>`;
+    } else if (cat.includes('Result') || cat.includes('Answer Key') || cat.includes('Merit List') || cat.includes('Cut Off')) {
+      feeSection.style.display = 'none';
+      container.innerHTML = `<div class="form-group"><label class="form-label">📢 Status</label><input type="text" class="form-input" id="field_status" placeholder="e.g., Declared Today"></div>`;
+    } else {
+      feeSection.style.display = 'none';
+      container.innerHTML = `<div class="form-group"><label class="form-label">ℹ️ Summary</label><input type="text" class="form-input" id="field_general" placeholder="Short description..."></div>`;
+    }
+  }
+
+  // ==================== POINT SELECTOR ====================
+  let currentPointTarget = null;
+
+  function switchPointLang(lang, btn) {
+    currentPointLang = lang;
+    document.querySelectorAll('.point-selector-modal .lang-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    document.querySelectorAll('.lang-btn').forEach(b => {
+      if (b.closest('.point-selector-modal') === null && b.closest('.card') !== null) {
+        b.classList.remove('active');
+      }
+    });
+    if (btn && btn.closest('.card') !== null) {
+      btn.classList.add('active');
+    }
+    if (document.getElementById('pointSelectorModal').classList.contains('show')) {
+      filterPoints();
+    }
+  }
+
+  function openPointSelector(targetBtn) {
+    currentTargetInput = targetBtn.parentElement.querySelector('input');
+    currentPointLang = document.querySelector('.card .lang-btn.active')?.textContent.includes('हिंदी') ? 'hi' : 'en';
+    document.getElementById('pointSelectorModal').classList.add('show');
+    document.getElementById('pointSearchInput').value = '';
+    document.querySelectorAll('.point-selector-modal .lang-btn').forEach(b => {
+      b.classList.remove('active');
+      if ((currentPointLang === 'hi' && b.textContent.includes('हिंदी')) || 
+          (currentPointLang === 'en' && b.textContent.includes('English'))) {
+        b.classList.add('active');
+      }
+    });
+    filterPoints();
+  }
+
+  function closePointSelector() {
+    document.getElementById('pointSelectorModal').classList.remove('show');
+    currentTargetInput = null;
+  }
+
+  function filterPoints() {
+    const query = document.getElementById('pointSearchInput')?.value?.toLowerCase() || '';
+    const points = allSmartPoints[currentPointLang] || smartPointsHI;
+    const filtered = query ? points.filter(p => p.toLowerCase().includes(query)) : points;
+    const list = document.getElementById('pointSelectorList');
+    list.innerHTML = filtered.map(p => `
+      <div class="point-selector-item" onclick="selectPoint('${escapeAttr(p)}')">
+        <span style="color:#7c3aed;">●</span>
+        <span>${escHtml(p)}</span>
+      </div>
+    `).join('');
+  }
+
+  function selectPoint(point) {
+    if (currentTargetInput) {
+      currentTargetInput.value = point;
+      currentTargetInput.focus();
+    }
+    closePointSelector();
+  }
+
+  // ==================== DYNAMIC ROWS ====================
+  function addDynamicRow(containerId, type) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    const row = document.createElement('div');
+    row.className = 'dynamic-row';
+    if (type === 'date') {
+      row.innerHTML = `<input type="text" placeholder="Label" class="input-sm"><input type="date" class="input-sm input-sm-wide"><button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>`;
+    } else if (type === 'fee') {
+      row.innerHTML = `<input type="text" placeholder="Category" class="input-sm"><input type="text" placeholder="Fee" class="input-sm input-sm-wide"><button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>`;
+    } else if (type === 'bullet') {
+      row.innerHTML = `
+        <span style="color:#7c3aed;font-weight:bold;margin:0 4px;">●</span>
+        <input type="text" placeholder="Point details..." class="input-sm point-input" style="flex:1">
+        <button type="button" class="btn-smart-point" onclick="openPointSelector(this)">+</button>
+        <button class="btn-remove-row" onclick="this.parentElement.remove()">✕</button>`;
+    } else if (type === 'link') {
+      row.innerHTML = `
+        <input type="text" placeholder="Link Name" class="input-sm" style="flex:1.2">
+        <input type="url" placeholder="https://..." class="input-sm input-sm-wide" style="flex:2">
+        <button class="btn-remove-row" onclick="this.parentElement.remove()" style="width:28px;height:28px;border-radius:50%;background:var(--danger-light);color:var(--danger);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;transition:var(--transition-bounce);flex-shrink:0;">✕</button>`;
+    }
+    container.appendChild(row);
+  }
+
+  function clearContainer(containerId, type) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    container.innerHTML = '';
+    addDynamicRow(containerId, type);
+    showToast('🧹 Cleared!', 'info');
+  }
+
+  // ==================== DATA EXTRACTION ====================
+  function getFormattedDate(d) { if(!d) return ''; const p=d.split('-'); return p.length===3?`${p[2]}/${p[1]}/${p[0]}`:d; }
+
+  function extractRows(containerId, formatFn) {
+    const container = document.getElementById(containerId);
+    if (!container) return { text: '', items: [], hasData: false };
+    const rows = container.querySelectorAll('.dynamic-row');
+    let text = '', items = [], hasData = false;
+    rows.forEach(row => { 
+      const r = formatFn(row); 
+      if(r && r.text) { 
+        text += r.text + '\n'; 
+        if (r.item) items.push(r.item); 
+        hasData = true; 
+      } 
+    });
+    return { text, items, hasData };
+  }
+
+  function fmtDate(row){ 
+    const i=row.querySelectorAll('input'); 
+    const l=i[0]?.value?.trim(); 
+    const v=i[1]?.value; 
+    if (l && v) {
+      return { text: `📅 *${l}* : ${getFormattedDate(v)}`, item: { label: l, value: v } };
+    }
+    return null;
+  }
+  
+  function fmtFee(row){ 
+    const i=row.querySelectorAll('input'); 
+    const c=i[0]?.value?.trim(); 
+    const f=i[1]?.value?.trim(); 
+    if (c && f) {
+      return { text: `💰 *${c}* : ${f}`, item: { category: c, fee: f } };
+    }
+    return null;
+  }
+  
+  function fmtBullet(row){ 
+    const inp=row.querySelector('input'); 
+    const v=inp?.value?.trim(); 
+    return v ? { text: `● ${v}`, item: v } : null;
+  }
+  
+  function fmtLink(row) {
+    const i = row.querySelectorAll('input');
+    const n = i[0]?.value?.trim();
+    const u = i[1]?.value?.trim();
+    if (n && u) {
+      return { text: `🔗 *${n}*\n${u}`, item: { name: n, url: u } };
+    }
+    return null;
+  }
+
+  // ==================== POST GENERATION ====================
+  function processPostData() {
+    const category = document.getElementById('postCategory')?.value || '';
+    const subCategory = document.getElementById('subCategoryInput')?.value?.trim() || category;
+    const title = document.getElementById('mainTitle')?.value?.trim();
+    const shortDesc = document.getElementById('shortDescription')?.value?.trim();
+    const editingId = document.getElementById('editingPostId')?.value;
+    const phone = document.getElementById('contactPhoneInput')?.value?.trim() || '91XXXXXXXXXX';
+    const email = document.getElementById('contactEmailInput')?.value?.trim() || '';
+    const showPhone = document.getElementById('showPhoneCheckbox')?.checked;
+    const showEmail = document.getElementById('showEmailCheckbox')?.checked;
+    const branding = document.getElementById('brandingTextCustom')?.value?.trim() || document.getElementById('brandingTextSelect')?.value || '✅ Digital Dost Centre';
+    const pointsDesc = document.getElementById('pointsDescription')?.value?.trim() || '';
+
+    if (!title) { showToast('⚠️ Enter post title', 'error'); return; }
+
+    let customDetails = '';
+    if (document.getElementById('field_exam_start')) {
+      const start = document.getElementById('field_exam_start').value;
+      const end = document.getElementById('field_exam_end').value;
+      if (start || end) {
+        customDetails = `📅 *Exam Date :* ${start ? getFormattedDate(start) : 'TBA'}${end ? ' to ' + getFormattedDate(end) : ''} 👈\n`;
+      }
+    } else if (document.getElementById('field_start_date')) {
+      const s = document.getElementById('field_start_date').value;
+      const e = document.getElementById('field_end_date').value;
+      if (s || e) {
+        customDetails = `📅 *Start :* ${s ? getFormattedDate(s) : 'Started'}\n⚠️ *Last :* ${e ? getFormattedDate(e) : 'Soon'} 👈\n`;
+      }
+    } else if (document.getElementById('field_status') && document.getElementById('field_status').value) {
+      customDetails = `📢 *Status :* ${document.getElementById('field_status').value} 👈\n`;
+    } else if (document.getElementById('field_general') && document.getElementById('field_general').value) {
+      customDetails = `ℹ️ *Info :* ${document.getElementById('field_general').value} 👈\n`;
+    }
+
+    const dates = extractRows('extraDatesContainer', fmtDate);
+    const fees = extractRows('feeContainer', fmtFee);
+    const bullets = extractRows('bulletContainer', fmtBullet);
+    const links = extractRows('linksContainer', fmtLink);
+
+    let body = `✨ *${branding}* ✨\n`;
+    body += `━━━━━━━━━━━━━━━━━━━━\n`;
+    body += `🚀 *${subCategory.toUpperCase()}*\n\n`;
+    body += `🔥 *${title}*\n`;
+    if (shortDesc) body += `\n📝 *Description :*\n${shortDesc}\n`;
+    if (customDetails) body += `\n${customDetails}`;
+    if (dates.hasData) body += `\n📆 *DATES*\n━━━━━━━━━━━━━━━━━━━━\n${dates.text}`;
+    if (fees.hasData && document.getElementById('feeSection').style.display !== 'none') body += `\n💳 *FEE DETAILS*\n━━━━━━━━━━━━━━━━━━━━\n${fees.text}`;
+    if (bullets.hasData) {
+      body += `\n📌 *महत्वपूर्ण जानकारी*`;
+      if (pointsDesc) body += ` - ${pointsDesc}`;
+      body += `\n━━━━━━━━━━━━━━━━━━━━\n${bullets.text}`;
+    }
+    if (links.hasData) body += `\n━━━━━━━━━━━━━━━━━━━━\n\n⚡ *LINKS* ⚡\n\n${links.text}`;
+    body += `\n${branding}`;
+    if (showPhone) body += `\n📞 *Apply के लिए संपर्क करें :* ${phone}`;
+    if (showEmail && email) body += `\n📧 *Mail :* ${email}`;
+    body += `\n\n🤝 Join For Fast Alerts!`;
+
+    activeGlobalText = body;
+    document.getElementById('msgContent').innerText = body;
+    document.getElementById('previewArea').style.display = 'block';
+
+    const postData = { 
+      id: editingId || 'post_'+Date.now(), 
+      category, 
+      subCategory,
+      title, 
+      shortDescription: shortDesc||'', 
+      body, 
+      phone, 
+      email, 
+      branding, 
+      pointsDescription: pointsDesc, 
+      dates: dates.items, 
+      fees: fees.items, 
+      bullets: bullets.items, 
+      links: links.items, 
+      createdAt: Date.now(), 
+      updatedAt: Date.now() 
+    };
+    
+    let posts = getPosts();
+    if (editingId) { 
+      const idx = posts.findIndex(p=>p.id===editingId); 
+      if(idx>-1) posts[idx]={...posts[idx],...postData,createdAt:posts[idx].createdAt}; 
+      showToast('✅ Updated!','success'); 
+    } else { 
+      posts.unshift(postData); 
+      showToast('✅ Published!','success'); 
+    }
+    savePosts(posts);
+    
+    if (phone && phone !== '91XXXXXXXXXX') saveContactToHistory('phone');
+    if (email && email !== 'digitaldost@example.com') saveContactToHistory('email');
+    
+    resetGenerateForm();
+    document.getElementById('appContent').scrollTop = 0;
+  }
+
+  function resetGenerateForm() {
+    document.getElementById('editingPostId').value = '';
+    document.getElementById('mainTitle').value = '';
+    document.getElementById('shortDescription').value = '';
+    document.getElementById('pointsDescription').value = '';
+    document.getElementById('previewArea').style.display = 'none';
+    activeGlobalText = '';
+    handleCategoryChange();
+  }
+
+  function copyFromPreview() {
+    if (!activeGlobalText) { showToast('⚠️ Generate first','error'); return; }
+    navigator.clipboard.writeText(activeGlobalText).then(()=>showToast('📋 Copied!','success')).catch(()=>showToast('Failed','error'));
+  }
+
+  function shareFromPreview() {
+    if (!activeGlobalText) { showToast('⚠️ Generate first','error'); return; }
+    openShareModal(activeGlobalText);
+  }
+
+  // ==================== SHARE ====================
+  function openShareModal(text) {
+    shareText = text;
+    const grid = document.getElementById('shareGrid');
+    const platforms = [
+      {name:'WhatsApp',icon:'fa-brands fa-whatsapp',cls:'bg-wa',action:'whatsapp',color:'#25D366'},
+      {name:'Telegram',icon:'fa-brands fa-telegram',cls:'bg-tele',action:'telegram',color:'#0088cc'},
+      {name:'Instagram',icon:'fa-brands fa-instagram',cls:'bg-insta',action:'instagram',color:'#E1306C'},
+      {name:'Twitter/X',icon:'fa-brands fa-x-twitter',cls:'bg-twitter',action:'twitter',color:'#1DA1F2'},
+      {name:'Facebook',icon:'fa-brands fa-facebook',cls:'bg-wab',action:'facebook',color:'#1877F2'},
+      {name:'YouTube',icon:'fa-brands fa-youtube',cls:'bg-yt',action:'youtube',color:'#FF0000'},
+      {name:'LinkedIn',icon:'fa-brands fa-linkedin',cls:'bg-linkedin',action:'linkedin',color:'#0a66c2'},
+      {name:'Snapchat',icon:'fa-brands fa-snapchat',cls:'bg-snap',action:'snapchat',color:'#FFFC00'},
+      {name:'Pinterest',icon:'fa-brands fa-pinterest',cls:'bg-pinterest',action:'pinterest',color:'#bd081c'},
+      {name:'Copy',icon:'fa-solid fa-copy',cls:'bg-copy',action:'copy',color:'#475569'},
+    ];
+    grid.innerHTML = platforms.map(p=>`
+      <div class="share-option" onclick="shareTo('${p.action}')">
+        <div class="share-icon-circle ${p.cls}" style="font-size:22px;">
+          <i class="${p.icon}"></i>
+        </div>
+        <span class="share-label">${p.name}</span>
+      </div>
+    `).join('');
+    document.getElementById('shareModal').style.display = 'flex';
+  }
+
+  function shareTo(platform) {
+    if (!shareText) return;
+    const encoded = encodeURIComponent(shareText);
+    switch(platform) {
+      case 'whatsapp': window.open(`https://wa.me/?text=${encoded}`,'_blank'); break;
+      case 'telegram': window.open(`https://t.me/share/url?text=${encoded}`,'_blank'); break;
+      case 'instagram': navigator.clipboard.writeText(shareText).then(()=>{window.open('https://instagram.com','_blank');showToast('📋 Copied! Paste on Instagram','info');}); break;
+      case 'twitter': window.open(`https://twitter.com/intent/tweet?text=${encoded}`,'_blank'); break;
+      case 'facebook': window.open(`https://www.facebook.com/sharer/sharer.php?u=&quote=${encoded}`,'_blank'); break;
+      case 'youtube': navigator.clipboard.writeText(shareText).then(()=>{window.open('https://youtube.com','_blank');showToast('📋 Copied! Paste on YouTube','info');}); break;
+      case 'linkedin': window.open(`https://www.linkedin.com/sharing/share-offsite/?url=&summary=${encoded}`,'_blank'); break;
+      case 'snapchat': navigator.clipboard.writeText(shareText).then(()=>{window.open('https://snapchat.com','_blank');showToast('📋 Copied! Paste on Snapchat','info');}); break;
+      case 'pinterest': navigator.clipboard.writeText(shareText).then(()=>{window.open('https://pinterest.com','_blank');showToast('📋 Copied! Paste on Pinterest','info');}); break;
+      case 'copy': navigator.clipboard.writeText(shareText).then(()=>showToast('📋 Copied!','success')).catch(()=>showToast('Failed','error')); break;
+    }
+    if (!['instagram','youtube','snapchat','pinterest'].includes(platform)) closeModals();
+    if (platform==='copy') closeModals();
+  }
+
+  // ==================== REAL PREVIEW ====================
+  function openRealPreviewFromShare() {
+    if (!shareText) { showToast('No content to preview','error'); return; }
+    showRealPreview('WhatsApp', shareText);
+  }
+
+  function showRealPreview(platform, text) {
+    document.getElementById('realPreviewPlatform').textContent = `📱 ${platform} Preview`;
+    const body = document.getElementById('realPreviewBody');
+    const colors = {
+      'WhatsApp': { bg: '#e7f8e7', bubble: '#dcf8c6', header: '#075e54' },
+      'Telegram': { bg: '#e8f4fd', bubble: '#fff', header: '#0088cc' },
+      'Instagram': { bg: '#fdf2f8', bubble: '#fff', header: '#E1306C' },
+      'Twitter/X': { bg: '#f0f7ff', bubble: '#fff', header: '#1DA1F2' },
+      'Facebook': { bg: '#e8f0fe', bubble: '#fff', header: '#1877F2' },
+    };
+    const style = colors[platform] || colors['WhatsApp'];
+    body.style.background = style.bg;
+    body.innerHTML = `
+      <div style="background:${style.header};color:white;padding:8px 12px;border-radius:8px 8px 0 0;margin-bottom:10px;">
+        <strong style="font-size:11px;">${platform} Style Preview</strong>
+      </div>
+      <div style="background:${style.bubble};padding:12px;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,0.1);">
+        ${text.replace(/\n/g,'<br>')}
+      </div>
+      <p style="font-size:8px;color:var(--gray-400);margin-top:8px;text-align:center;">This is how it will look on ${platform}</p>
+    `;
+    document.getElementById('realPreviewOverlay').classList.add('show');
+  }
+
+  function closeRealPreview() {
+    document.getElementById('realPreviewOverlay').classList.remove('show');
+  }
+
+  // ==================== PLATFORM PREVIEW ====================
+  function openPreviewModal(postId) {
+    const posts = getPosts();
+    const post = posts.find(p=>p.id===postId);
+    if (!post) { showToast('Post not found','error'); return; }
+    currentPreviewPost = post;
+    document.querySelector('#previewModal .modal-header span').innerText = `👁️ ${post.branding || 'Platform Preview'}`;
+    const platforms = ['WhatsApp','Telegram','Instagram','Twitter/X','YouTube','Snapchat','Facebook'];
+    document.getElementById('platformTabs').innerHTML = platforms.map((p,i)=>`<button class="platform-tab ${i===0?'active':''}" onclick="switchPlatformPreview('${p}')">${p}</button>`).join('');
+    switchPlatformPreview('WhatsApp');
+    document.getElementById('previewModal').style.display = 'flex';
+    document.getElementById('previewShareBtn').onclick = ()=>{ closeModals(); openShareModal(post.body); };
+  }
+
+  function switchPlatformPreview(platform) {
+    document.querySelectorAll('.platform-tab').forEach(t=>t.classList.remove('active'));
+    document.querySelectorAll('.platform-tab').forEach(t=>{ if(t.textContent.trim()===platform) t.classList.add('active'); });
+    const contentDiv = document.getElementById('platformPreviewContent');
+    const text = currentPreviewPost?.body || '';
+    const styles = {
+      'WhatsApp':'whatsapp-preview','Telegram':'telegram-preview','Instagram':'instagram-preview',
+      'Twitter/X':'twitter-preview','YouTube':'youtube-preview','Snapchat':'snapchat-preview',
+      'Facebook':'twitter-preview'
+    };
+    const icons = {
+      'WhatsApp':'💬','Telegram':'✈️','Instagram':'📷','Twitter/X':'🐦',
+      'YouTube':'▶️','Snapchat':'👻','Facebook':'📘'
+    };
+    contentDiv.className = `platform-preview-content ${styles[platform]||''}`;
+    contentDiv.innerHTML = `
+      <div style="font-weight:600;margin-bottom:8px;">${icons[platform]} ${platform} Preview</div>
+      <div style="font-size:11px;line-height:1.8;">${text.replace(/\n/g,'<br>')}</div>
+      <button style="margin-top:10px;padding:8px 16px;background:var(--purple);color:white;border:none;border-radius:20px;cursor:pointer;font-size:10px;font-weight:500;" onclick="showRealPreview('${platform}','${escapeAttr(text)}');closeModals()">
+        🔍 View Real Preview
+      </button>`;
+  }
+
+  // ==================== GENERATE IMAGE VIA CHATGPT ====================
+  function generateImageViaChatGPT() {
+    if (!currentPreviewPost || !currentPreviewPost.body) {
+      showToast('No post to generate image','error');
+      return;
+    }
+    const postText = currentPreviewPost.body;
+    const prompt = `Create a professional, attractive social media post image in Hindi/English style for the following text. Make it look like a government job alert / sarkari naukri update with good colors and design:\n\n${postText}`;
+    const encodedPrompt = encodeURIComponent(prompt);
+    window.open(`https://chat.openai.com/?prompt=${encodedPrompt}`, '_blank');
+    showToast('🖼️ Opening ChatGPT... Send the prompt to generate image!','info');
+  }
+
+  // ==================== AI VIDEO GENERATOR ====================
+  function openAIModal(postId) {
+    const posts = getPosts();
+    const post = posts.find(p=>p.id===postId);
+    if (!post) { showToast('Post not found','error'); return; }
+    currentPreviewPost = post;
+    
+    const aiPlatforms = [
+      {name:'Gemini',icon:'✨',color:'#4285f4',url:'https://gemini.google.com',prompt:'Create a professional video script in Hindi/English based on this content and suggest how to make a video:'},
+      {name:'ChatGPT',icon:'🤖',color:'#10a37f',url:'https://chat.openai.com',prompt:'Create a professional video script for this government job alert post. Include visuals, timing, and narration in Hindi/English:'},
+      {name:'Claude',icon:'🧠',color:'#7c3aed',url:'https://claude.ai',prompt:'Generate a detailed video production plan for this social media post. Include script, visuals, and music suggestions:'},
+      {name:'Copilot',icon:'💻',color:'#0078d4',url:'https://copilot.microsoft.com',prompt:'Create a video outline and script based on this post content:'},
+      {name:'Perplexity',icon:'🔍',color:'#1a1a2e',url:'https://perplexity.ai',prompt:'Research and create a video script for this government job alert post:'},
+      {name:'DeepSeek',icon:'🐋',color:'#0066cc',url:'https://chat.deepseek.com',prompt:'Create a comprehensive video production guide for this post:'},
+      {name:'Meta AI',icon:'🌐',color:'#0668e1',url:'https://www.meta.ai',prompt:'Generate a video script with visual directions for this social media post:'},
+      {name:'Poe',icon:'📱',color:'#6c5ce7',url:'https://poe.com',prompt:'Create a video production plan with script for this job alert post:'},
+      {name:'Pi AI',icon:'🤗',color:'#ff6b6b',url:'https://pi.ai',prompt:'Help me create a engaging video script for this government job notification:'},
+      {name:'HuggingChat',icon:'🤖',color:'#ff9f43',url:'https://huggingface.co/chat',prompt:'Generate a detailed video script and production guide for this post:'},
+    ];
+    
+    document.getElementById('aiGrid').innerHTML = aiPlatforms.map(ai => `
+      <div class="ai-option" onclick="openAIPlatform('${ai.url}','${escapeAttr(ai.prompt)}')">
+        <div class="ai-icon">${ai.icon}</div>
+        <div style="font-weight:600;font-size:11px;">${ai.name}</div>
+        <div style="font-size:8px;color:var(--gray-400);">Click to open</div>
+      </div>
+    `).join('');
+    
+    document.getElementById('aiModal').style.display = 'flex';
+  }
+
+  function openAIPlatform(url, prompt) {
+    if (!currentPreviewPost) return;
+    const fullPrompt = `${prompt}\n\n${currentPreviewPost.body}`;
+    const encoded = encodeURIComponent(fullPrompt);
+    window.open(`${url}?q=${encoded}`, '_blank');
+    closeModals();
+    showToast('🤖 Opening AI platform...','success');
+  }
+
+  // ==================== FULL SCREEN EDIT ====================
+  function openFullEdit(postId) {
+    const posts = getPosts();
+    const post = posts.find(p=>p.id===postId);
+    if (!post) { showToast('Not found','error'); return; }
+    
+    fullEditPostId = postId;
+    const body = document.getElementById('fullEditBody');
+    
+    body.innerHTML = `
+      <div class="card">
+        <div class="card-header"><div class="icon-circle icon-blue">📂</div>Category</div>
+        <div class="form-group">
+          <select class="form-select" id="fullEditCategory">${allCategories.map(c=>`<option value="${c}" ${c===post.category?'selected':''}>${c}</option>`).join('')}</select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Sub Category</label>
+          <input type="text" class="form-input" id="fullEditSubCategory" value="${escapeAttr(post.subCategory || post.category)}">
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><div class="icon-circle icon-blue">🔥</div>Title & Description</div>
+        <div class="form-group">
+          <label class="form-label">Post Title</label>
+          <input type="text" class="form-input" id="fullEditTitle" value="${escapeAttr(post.title)}">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Short Description</label>
+          <textarea class="form-textarea" id="fullEditDescription" rows="3">${escHtml(post.shortDescription||'')}</textarea>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><div class="icon-circle icon-green">📄</div>Full Body Content</div>
+        <div class="form-group">
+          <textarea class="form-textarea" id="fullEditBody" rows="15" style="font-size:11px;line-height:1.6;">${escHtml(post.body||'')}</textarea>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><div class="icon-circle icon-purple">📱</div>Contact Info</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Phone</label>
+            <input type="text" class="form-input" id="fullEditPhone" value="${escapeAttr(post.phone||'')}">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-input" id="fullEditEmail" value="${escapeAttr(post.email||'')}">
+          </div>
+        </div>
+      </div>
+    `;
+    
+    document.getElementById('fullEditPage').classList.add('active');
+  }
+
+  function closeFullEdit() {
+    document.getElementById('fullEditPage').classList.remove('active');
+    fullEditPostId = null;
+  }
+
+  function saveFullEditChanges() {
+    if (!fullEditPostId) return;
+    const posts = getPosts();
+    const idx = posts.findIndex(p=>p.id===fullEditPostId);
+    if (idx===-1) return;
+    
+    const updatedBody = document.getElementById('fullEditBody')?.value?.trim() || posts[idx].body;
+    
+    posts[idx] = {
+      ...posts[idx],
+      category: document.getElementById('fullEditCategory')?.value || posts[idx].category,
+      subCategory: document.getElementById('fullEditSubCategory')?.value?.trim() || posts[idx].category,
+      title: document.getElementById('fullEditTitle')?.value?.trim() || posts[idx].title,
+      shortDescription: document.getElementById('fullEditDescription')?.value?.trim() || '',
+      body: updatedBody,
+      phone: document.getElementById('fullEditPhone')?.value?.trim() || posts[idx].phone,
+      email: document.getElementById('fullEditEmail')?.value?.trim() || posts[idx].email,
+      updatedAt: Date.now()
+    };
+    
+    savePosts(posts);
+    closeFullEdit();
+    renderHistory();
+    showToast('✅ Post updated successfully!','success');
+  }
+
+  // ==================== DELETE ====================
+  function openDeleteDialog(postId) { 
+    pendingDeleteId = postId; 
+    document.getElementById('deleteModal').style.display = 'flex'; 
+  }
+  
+  document.getElementById('confirmDelBtn').addEventListener('click',()=>{
+    if (!pendingDeleteId) return;
+    let posts = getPosts().filter(p=>p.id!==pendingDeleteId);
+    savePosts(posts); 
+    closeModals(); 
+    renderHistory(); 
+    showToast('🗑️ Deleted','info');
+  });
+  
+  function openDeleteAllDialog() { 
+    document.getElementById('deleteAllModal').style.display = 'flex'; 
+  }
+  
+  document.getElementById('confirmDelAllBtn').addEventListener('click',()=>{
+    localStorage.removeItem(STORAGE_KEY); 
+    closeModals(); 
+    renderHistory(); 
+    showToast('🗑️ All deleted','info');
+  });
+
+  // ==================== HISTORY ====================
+  function renderHistory() {
+    const posts = getPosts();
+    const list = document.getElementById('historyList');
+    if (posts.length===0) {
+      list.innerHTML = `<div class="empty-state"><span class="material-icons">article</span><h4>No Posts Yet</h4><p>Generate your first post</p></div>`;
+      return;
+    }
+    list.innerHTML = posts.map(post=>{
+      const timeAgo = formatTimeAgo(post.createdAt);
+      const preview = (post.body||'').substring(0,120).replace(/\n/g,' ')+'...';
+      const isCustom = isCustomCategory(post.category);
+      return `<div class="history-item">
+        <div class="history-item-header">
+          <span class="history-tag ${isCustom?'custom-tag':''}">📋 ${escHtml(post.category||'General')} ${isCustom?'⭐':''}</span>
+          <span class="history-time">${timeAgo}</span>
+        </div>
+        <div class="history-title">${escHtml(post.title||'Untitled')}</div>
+        <div class="history-preview-text">${escHtml(preview)}</div>
+        <div class="history-actions">
+          <button class="btn-action-sm btn-action-preview" onclick="openPreviewModal('${post.id}')">
+            <span class="material-icons" style="font-size:11px">visibility</span> Preview
+          </button>
+          <button class="btn-action-sm btn-action-share" onclick="openShareFromHistory('${post.id}')">
+            <span class="material-icons" style="font-size:11px">share</span> Share
+          </button>
+          <button class="btn-action-sm btn-action-edit" onclick="openFullEdit('${post.id}')">
+            <span class="material-icons" style="font-size:11px">edit</span> Edit
+          </button>
+          <button class="btn-action-sm btn-action-ai" onclick="openAIModal('${post.id}')">
+            <span class="material-icons" style="font-size:11px">smart_toy</span> Gemini
+          </button>
+          <button class="btn-action-sm btn-action-delete" onclick="openDeleteDialog('${post.id}')">
+            <span class="material-icons" style="font-size:11px">delete</span> Delete
+          </button>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  function openShareFromHistory(postId) {
+    const post = getPosts().find(p=>p.id===postId);
+    if (!post) { showToast('Not found','error'); return; }
+    openShareModal(post.body);
+  }
+
+  function formatTimeAgo(ts) {
+    if (!ts) return '';
+    const diff = Date.now()-ts;
+    const s=Math.floor(diff/1000), m=Math.floor(s/60), h=Math.floor(m/60), d=Math.floor(h/24);
+    if (d>30) return new Date(ts).toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+    if (d>0) return `${d}d ago`;
+    if (h>0) return `${h}h ago`;
+    if (m>0) return `${m}m ago`;
+    return 'Just now';
+  }
+
+  // ==================== INIT ====================
+  initAll();
+  
+  // Close point selector on overlay click
+  document.getElementById('pointSelectorModal')?.addEventListener('click', function(e) {
+    if (e.target === this) closePointSelector();
+  });
+  
+  // Close real preview on overlay click
+  document.getElementById('realPreviewOverlay')?.addEventListener('click', function(e) {
+    if (e.target === this) closeRealPreview();
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#f0f2f5">
+  
+  <!-- SEO META TAGS (UNCHANGED) -->
+  <title>Post Generator</title>
+  <meta name="description" content="Post Generator is a professional platform for creating Sarkari Naukri, Admit Card, Result, Admission and Job Alert posts quickly and easily.">
+  <meta name="keywords" content="Post Generator, Sarkari Naukri Post Generator, Admit Card Generator, Result Generator, Job Alert Creator, Admission Post Maker">
+  <meta name="author" content="Post Generator">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Post Generator - Professional Post Creation Platform">
+  <meta property="og:description" content="Create professional Sarkari Naukri, Admit Card, Result and Admission posts instantly with Post Generator.">
+  <meta property="og:image" content="logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
+  
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "WebSite", "name": "Post Generator", "url": "https://YOUR-DOMAIN.com/", "image": "https://YOUR-DOMAIN.com/logo.png" }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Prevent scrolling - fixed full screen */
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f0f2f5;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      overflow: hidden;
+      position: fixed;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Light Mode */
+    :root {
+      --bg-page: #f0f2f5;
+      --card-bg: #ffffff;
+      --text-primary: #1e293b;
+      --text-secondary: #64748b;
+      --border-color: #e2e8f0;
+      --input-bg: #ffffff;
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --accent-light: #e0e7ff;
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+      --danger: #ef4444;
+      --success: #10b981;
+      --warning: #f59e0b;
+    }
+
+    /* Dark Mode */
+    body.dark {
+      --bg-page: #0f1724;
+      --card-bg: #1e293b;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --border-color: #334155;
+      --input-bg: #0f1724;
+      --accent: #818cf8;
+      --accent-hover: #a5b4fc;
+      --accent-light: #312e81;
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    body {
+      background: var(--bg-page);
+      transition: background 0.2s ease;
+    }
+
+    .login-container {
+      width: 100%;
+      max-width: 460px;
+      margin: 0 auto;
+    }
+
+    .login-card {
+      background: var(--card-bg);
+      border-radius: 36px;
+      padding: 2rem 1.8rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border-color);
+      transition: all 0.2s ease;
+    }
+
+    /* Header */
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    .logo-icon i {
+      font-size: 24px;
+      color: white;
+    }
+    .logo-area h1 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--text-primary), var(--accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .header-actions {
+      display: flex;
+      gap: 10px;
+    }
+    .icon-btn {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      border-radius: 40px;
+      padding: 8px 14px;
+      cursor: pointer;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: 0.2s;
+    }
+    .icon-btn:hover {
+      background: var(--accent-light);
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .theme-btn {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      border-radius: 40px;
+      padding: 8px 14px;
+      cursor: pointer;
+      color: var(--text-secondary);
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    .theme-btn:hover {
+      background: var(--accent-light);
+      transform: rotate(15deg);
+    }
+
+    /* Form */
+    .field {
+      margin-bottom: 1.5rem;
+    }
+    .field-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-secondary);
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .custom-select {
+      position: relative;
+    }
+    .select-trigger {
+      width: 100%;
+      background: var(--input-bg);
+      border: 1.5px solid var(--border-color);
+      border-radius: 20px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      color: var(--text-primary);
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .select-trigger:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .select-dropdown {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      right: 0;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      z-index: 20;
+      display: none;
+      overflow: hidden;
+      animation: fadeIn 0.2s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .select-dropdown.show {
+      display: block;
+    }
+    .select-option {
+      padding: 0.9rem 1rem;
+      cursor: pointer;
+      transition: 0.15s;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .select-option:hover {
+      background: var(--accent-light);
+    }
+    .select-option.selected {
+      background: var(--accent);
+      color: white;
+    }
+
+    .input-wrapper {
+      position: relative;
+    }
+    .input-field {
+      width: 100%;
+      background: var(--input-bg);
+      border: 1.5px solid var(--border-color);
+      border-radius: 20px;
+      padding: 0.9rem 1rem;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      outline: none;
+      transition: 0.2s;
+    }
+    .input-field:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-light);
+    }
+    .toggle-pw {
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .toggle-pw:hover {
+      color: var(--accent);
+    }
+
+    .login-btn {
+      width: 100%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+      border: none;
+      border-radius: 20px;
+      padding: 1rem;
+      font-weight: 700;
+      font-size: 1rem;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 0.5rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .login-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+    }
+    .login-btn:active {
+      transform: translateY(0);
+    }
+    .login-btn.loading {
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    /* Action Buttons */
+    .action-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      margin: 1.5rem 0 0;
+    }
+    .action-btn {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      border-radius: 40px;
+      padding: 8px 24px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .action-btn i {
+      font-size: 0.9rem;
+    }
+    .action-btn:hover {
+      background: var(--accent-light);
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* Popup Modal */
+    .popup-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      visibility: hidden;
+      opacity: 0;
+      transition: 0.2s;
+    }
+    .popup-overlay.active {
+      visibility: visible;
+      opacity: 1;
+    }
+    .popup-card {
+      background: var(--card-bg);
+      border-radius: 32px;
+      max-width: 400px;
+      width: 85%;
+      border: 1px solid var(--border-color);
+      overflow: hidden;
+      transform: scale(0.95);
+      transition: 0.2s;
+      text-align: center;
+    }
+    .popup-overlay.active .popup-card {
+      transform: scale(1);
+    }
+    .popup-header {
+      padding: 1rem;
+      display: flex;
+      justify-content: flex-end;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .popup-body {
+      padding: 1.5rem;
+    }
+    .popup-body i {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+    .popup-body h3 {
+      margin: 10px 0;
+      color: var(--text-primary);
+    }
+    .popup-body p {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+    .popup-close {
+      background: var(--accent);
+      border: none;
+      padding: 10px 24px;
+      border-radius: 40px;
+      color: white;
+      font-weight: 600;
+      margin-top: 18px;
+      cursor: pointer;
+    }
+    .close-icon {
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: var(--text-secondary);
+    }
+    /* Small stylish text in info popup */
+    .info-small-text {
+      font-family: 'Source Code Pro', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.3px;
+      text-align: left;
+      margin: 10px 0;
+      padding: 6px;
+      background: var(--accent-light);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-switch-popup {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .lang-btn-popup {
+      background: var(--input-bg);
+      border: 1px solid var(--border-color);
+      padding: 6px 16px;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text-primary);
+    }
+    .lang-btn-popup.active {
+      background: var(--accent);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+<div class="login-container" id="loginPageContainer">
+  <div class="login-card">
+    <div class="card-header">
+      <div class="logo-area">
+        <div class="logo-icon"><i class="fas fa-pen-fancy"></i></div>
+        <h1>Digital Dost Centre</h1>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="infoBtn"><i class="fas fa-info-circle"></i> <span>Info</span></button>
+        <button class="theme-btn" id="themeToggle"><i class="fas fa-moon"></i></button>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="field-label"><i class="fas fa-user"></i> USERNAME</div>
+      <div class="custom-select" id="userSelect">
+        <div class="select-trigger" id="selectTrigger">
+          <span><i class="fas fa-crown"></i> Digital Dost Centre</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="select-dropdown" id="userDropdown">
+          <div class="select-option selected" data-username="Digital Dost Centre">
+            <i class="fas fa-user-tie"></i> Digital Dost Centre
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="field-label"><i class="fas fa-lock"></i> PASSWORD</div>
+      <div class="input-wrapper">
+        <input type="password" class="input-field" id="passwordInput" placeholder="Enter password">
+        <button class="toggle-pw" id="togglePw"><i class="far fa-eye-slash"></i></button>
+      </div>
+    </div>
+
+    <button class="login-btn" id="loginBtn">
+      <span class="btn-normal"><i class="fas fa-arrow-right-to-bracket"></i> Sign In</span>
+      <span class="btn-loading" style="display:none;"><i class="fas fa-spinner fa-pulse"></i> Verifying...</span>
+    </button>
+
+    <div class="action-buttons">
+      <button class="action-btn" id="forgotBtn"><i class="fas fa-key"></i> Forgot Password?</button>
+      <button class="action-btn" id="supportBtn"><i class="fas fa-headset"></i> Need Help?</button>
+    </div>
+  </div>
+</div>
+
+<!-- Info Popup (Small Text) -->
+<div class="popup-overlay" id="infoPopup">
+  <div class="popup-card">
+    <div class="popup-header">
+      <button class="close-icon" onclick="closeInfoPopup()">&times;</button>
+    </div>
+    <div class="popup-body">
+      <i class="fas fa-shield-alt" style="color: var(--accent);"></i>
+      <h3 id="infoPopupTitle">Security Rules</h3>
+      <div class="lang-switch-popup" id="infoLangPopup">
+        <button class="lang-btn-popup active" data-lang="hi">हिंदी</button>
+        <button class="lang-btn-popup" data-lang="en">English</button>
+      </div>
+      <div id="infoPopupContent"></div>
+      <button class="popup-close" onclick="closeInfoPopup()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Message Popup -->
+<div class="popup-overlay" id="messagePopup">
+  <div class="popup-card">
+    <div class="popup-header"><button class="close-icon" onclick="closePopup()">&times;</button></div>
+    <div class="popup-body">
+      <i class="fas fa-info-circle" id="popupIcon"></i>
+      <h3 id="popupTitle">Message</h3>
+      <p id="popupMessage"></p>
+      <button class="popup-close" onclick="closePopup()">OK</button>
+    </div>
+  </div>
+</div>
+
+<!-- Support Popup -->
+<div class="popup-overlay" id="supportPopup">
+  <div class="popup-card">
+    <div class="popup-header"><button class="close-icon" onclick="closeSupportPopup()">&times;</button></div>
+    <div class="popup-body">
+      <i class="fas fa-phone-alt" style="color: var(--accent); font-size: 48px;"></i>
+      <h3>Support / सहायता</h3>
+      <div style="font-size: 28px; font-weight: 800; color: var(--accent); margin: 12px 0;">9153531472</div>
+      <p>Mon-Sat: 10AM - 7PM</p>
+      <button class="popup-close" onclick="closeSupportPopup()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Forgot Popup -->
+<div class="popup-overlay" id="forgotPopup">
+  <div class="popup-card">
+    <div class="popup-header"><button class="close-icon" onclick="closeForgotPopup()">&times;</button></div>
+    <div class="popup-body">
+      <i class="fas fa-key" style="color: var(--warning); font-size: 48px;"></i>
+      <h3>Reset Password</h3>
+      <p>Contact developer for password reset:</p>
+      <div style="font-size: 26px; font-weight: 800; color: var(--accent); margin: 10px 0;">9153531472</div>
+      <button class="popup-close" onclick="closeForgotPopup()">OK</button>
+    </div>
+  </div>
+</div>
+
+<!-- Lockout Popup -->
+<div class="popup-overlay" id="lockoutPopup">
+  <div class="popup-card">
+    <div class="popup-header"><button class="close-icon" onclick="closeLockoutPopup()">&times;</button></div>
+    <div class="popup-body">
+      <i class="fas fa-hourglass-half" style="color: var(--danger); font-size: 48px;"></i>
+      <h3>Account Locked 🔒</h3>
+      <p>5 बार गलत पासवर्ड डाला। 24 घंटे बाद प्रयास करें।</p>
+      <p><strong>24 hours lock</strong></p>
+      <div style="margin: 12px 0; font-weight: 600;">📞 9153531472</div>
+      <button class="popup-close" onclick="closeLockoutPopup()">OK</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // ========== CONFIG ==========
+  const CONFIG = {
+    validUsername: 'Digital Dost Centre',
+    validPassword: '915353',
+    supportNumber: '9153531472',
+    redirectUrl: 'digital.html'
+  };
+
+  // ========== SESSION MANAGEMENT (3 to 7 days auto-login) ==========
+  const SESSION_KEY = 'digital_dost_session_expiry';
+  
+  function getRandomDays() {
+    // Random between 3 and 7 days
+    return Math.floor(Math.random() * (7 - 3 + 1) + 3);
+  }
+  
+  function isSessionValid() {
+    const expiry = localStorage.getItem(SESSION_KEY);
+    if (!expiry) return false;
+    const now = Date.now();
+    return now < parseInt(expiry);
+  }
+  
+  function createSession() {
+    const days = getRandomDays();
+    const expiryTime = Date.now() + (days * 24 * 60 * 60 * 1000);
+    localStorage.setItem(SESSION_KEY, expiryTime.toString());
+    return days;
+  }
+  
+  function clearSession() {
+    localStorage.removeItem(SESSION_KEY);
+  }
+  
+  // Check if already logged in (session valid) → redirect to digital.html
+  if (isSessionValid()) {
+    window.location.href = CONFIG.redirectUrl;
+  }
+
+  // ========== SECURITY: Attempts ==========
+  let failedAttempts = parseInt(localStorage.getItem('loginFailedAttempts') || '0');
+  let lockUntil = parseInt(localStorage.getItem('loginLockUntil') || '0');
+  const now = Date.now();
+
+  function isLocked() {
+    if (lockUntil && now < lockUntil) return true;
+    if (lockUntil && now >= lockUntil) {
+      localStorage.removeItem('loginLockUntil');
+      localStorage.setItem('loginFailedAttempts', '0');
+      failedAttempts = 0;
+      lockUntil = 0;
+      return false;
+    }
+    return false;
+  }
+
+  function recordFailedAttempt() {
+    if (isLocked()) return true;
+    failedAttempts++;
+    localStorage.setItem('loginFailedAttempts', failedAttempts.toString());
+    if (failedAttempts >= 5) {
+      const lockDuration = 24 * 60 * 60 * 1000;
+      localStorage.setItem('loginLockUntil', (Date.now() + lockDuration).toString());
+      localStorage.setItem('loginFailedAttempts', '5');
+      failedAttempts = 5;
+      return true;
+    }
+    return false;
+  }
+
+  function resetAttempts() {
+    localStorage.setItem('loginFailedAttempts', '0');
+    failedAttempts = 0;
+  }
+
+  // ========== POPUP FUNCTIONS ==========
+  function showMessagePopup(icon, title, message, isError = false) {
+    const popup = document.getElementById('messagePopup');
+    const popupIcon = document.getElementById('popupIcon');
+    const popupTitle = document.getElementById('popupTitle');
+    const popupMsg = document.getElementById('popupMessage');
+    popupIcon.className = icon;
+    popupIcon.style.color = isError ? '#ef4444' : '#4f46e5';
+    popupTitle.innerText = title;
+    popupMsg.innerText = message;
+    popup.classList.add('active');
+  }
+  function closePopup() { document.getElementById('messagePopup').classList.remove('active'); }
+  function closeSupportPopup() { document.getElementById('supportPopup').classList.remove('active'); }
+  function closeForgotPopup() { document.getElementById('forgotPopup').classList.remove('active'); }
+  function closeLockoutPopup() { document.getElementById('lockoutPopup').classList.remove('active'); }
+  function closeInfoPopup() { document.getElementById('infoPopup').classList.remove('active'); }
+  function openSupportPopup() { document.getElementById('supportPopup').classList.add('active'); }
+  function openForgotPopup() { document.getElementById('forgotPopup').classList.add('active'); }
+  function openLockoutPopup() { document.getElementById('lockoutPopup').classList.add('active'); }
+  function openInfoPopup() { document.getElementById('infoPopup').classList.add('active'); }
+
+  // ========== DOM Elements ==========
+  const selectTrigger = document.getElementById('selectTrigger');
+  const userDropdown = document.getElementById('userDropdown');
+  const passwordInput = document.getElementById('passwordInput');
+  const loginBtn = document.getElementById('loginBtn');
+  const togglePw = document.getElementById('togglePw');
+  const themeToggle = document.getElementById('themeToggle');
+  const infoBtn = document.getElementById('infoBtn');
+  const forgotBtn = document.getElementById('forgotBtn');
+  const supportBtn = document.getElementById('supportBtn');
+
+  let selectedUsername = CONFIG.validUsername;
+
+  function toggleDropdown() { userDropdown.classList.toggle('show'); }
+  function selectUser(username, element) {
+    selectedUsername = username;
+    selectTrigger.querySelector('span').innerHTML = `<i class="fas fa-crown"></i> ${username}`;
+    userDropdown.classList.remove('show');
+    document.querySelectorAll('.select-option').forEach(opt => opt.classList.remove('selected'));
+    if (element) element.classList.add('selected');
+  }
+  selectTrigger.addEventListener('click', (e) => { e.stopPropagation(); toggleDropdown(); });
+  document.querySelectorAll('.select-option').forEach(opt => {
+    opt.addEventListener('click', (e) => {
+      e.stopPropagation();
+      selectUser(opt.getAttribute('data-username'), opt);
+    });
+  });
+  document.addEventListener('click', (e) => {
+    if (!selectTrigger.contains(e.target) && !userDropdown.contains(e.target)) userDropdown.classList.remove('show');
+  });
+
+  togglePw.addEventListener('click', () => {
+    const type = passwordInput.type === 'password' ? 'text' : 'password';
+    passwordInput.type = type;
+    togglePw.innerHTML = type === 'password' ? '<i class="far fa-eye-slash"></i>' : '<i class="far fa-eye"></i>';
+  });
+
+  // Login Handler
+  function handleLogin() {
+    if (isLocked()) { openLockoutPopup(); return; }
+    const password = passwordInput.value.trim();
+    if (selectedUsername !== CONFIG.validUsername) {
+      showMessagePopup('fas fa-exclamation-triangle', 'Error', '❌ Invalid Username', true);
+      return;
+    }
+    if (!password) {
+      showMessagePopup('fas fa-lock', 'Empty Field', '⚠️ Please enter password!', true);
+      return;
+    }
+    if (password !== CONFIG.validPassword) {
+      const locked = recordFailedAttempt();
+      const remaining = 5 - failedAttempts;
+      if (!locked) showMessagePopup('fas fa-times-circle', 'Wrong Password', `❌ Incorrect! ${remaining} attempts left.`, true);
+      else openLockoutPopup();
+      passwordInput.value = '';
+      return;
+    }
+    
+    // SUCCESS: Create session, clear attempts, redirect
+    resetAttempts();
+    const daysValid = createSession();
+    loginBtn.classList.add('loading');
+    loginBtn.querySelector('.btn-normal').style.display = 'none';
+    loginBtn.querySelector('.btn-loading').style.display = 'flex';
+    showMessagePopup('fas fa-check-circle', 'Success', `✅ Login successful! Auto-login for ${daysValid} days. Redirecting...`, false);
+    setTimeout(() => {
+      window.location.href = CONFIG.redirectUrl;
+    }, 1500);
+  }
+
+  loginBtn.addEventListener('click', handleLogin);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Enter') handleLogin(); });
+
+  forgotBtn.addEventListener('click', openForgotPopup);
+  supportBtn.addEventListener('click', openSupportPopup);
+  infoBtn.addEventListener('click', openInfoPopup);
+
+  // Theme Toggle
+  function setTheme(theme) {
+    if (theme === 'dark') {
+      document.body.classList.add('dark');
+      themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+      localStorage.setItem('theme', 'dark');
+    } else {
+      document.body.classList.remove('dark');
+      themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+      localStorage.setItem('theme', 'light');
+    }
+  }
+  if (localStorage.getItem('theme') === 'dark') setTheme('dark'); else setTheme('light');
+  themeToggle.addEventListener('click', () => {
+    if (document.body.classList.contains('dark')) setTheme('light');
+    else setTheme('dark');
+  });
+
+  // ========== INFO POPUP (Small Text / Monospace Style) ==========
+  const infoContent = {
+    hi: `
+      <div class="info-small-text"><i class="fas fa-fingerprint"></i> पासवर्ड सिर्फ 5 बार गलत</div>
+      <div class="info-small-text"><i class="fas fa-hourglass-half"></i> 5 गलत → 24 घंटे लॉक</div>
+      <div class="info-small-text"><i class="fas fa-ban"></i> गलत पासवर्ड → सिर्फ पॉपअप</div>
+      <div class="info-small-text"><i class="fas fa-phone-alt"></i> सहायता: 9153531472</div>
+      <div class="info-small-text"><i class="fas fa-clock"></i> समय: सुबह 10 - शाम 7</div>
+    `,
+    en: `
+      <div class="info-small-text"><i class="fas fa-fingerprint"></i> Only 5 wrong attempts</div>
+      <div class="info-small-text"><i class="fas fa-hourglass-half"></i> 5 fails → 24h lock</div>
+      <div class="info-small-text"><i class="fas fa-ban"></i> Wrong pass → popup only</div>
+      <div class="info-small-text"><i class="fas fa-phone-alt"></i> Support: 9153531472</div>
+      <div class="info-small-text"><i class="fas fa-clock"></i> Timing: 10AM - 7PM</div>
+    `
+  };
+  const infoTitles = { hi: 'सुरक्षा नियम', en: 'Security Rules' };
+  
+  function setInfoLanguage(lang) {
+    document.getElementById('infoPopupContent').innerHTML = infoContent[lang];
+    document.getElementById('infoPopupTitle').innerText = infoTitles[lang];
+  }
+  
+  document.querySelectorAll('#infoLangPopup .lang-btn-popup').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#infoLangPopup .lang-btn-popup').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      setInfoLanguage(btn.getAttribute('data-lang'));
+    });
+  });
+  setInfoLanguage('hi');
+
+  // Initial lock check
+  if (isLocked()) {
+    loginBtn.classList.add('loading');
+    loginBtn.disabled = true;
+    openLockoutPopup();
+  }
+  selectUser(CONFIG.validUsername, document.querySelector('.select-option'));
+</script>
+</body>
+</html>
